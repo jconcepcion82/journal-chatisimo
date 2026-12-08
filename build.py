@@ -461,7 +461,10 @@ if(location.hash)f(location.hash.slice(1));}})();</script>"""
 <h2>Liens et recommandations</h2><p>Certains articles recommandent des produits de la boutique <a href="{CFG['shop_url']}">Chatisimo</a>, que nous éditons, ou des produits vendus sur Amazon via des liens affiliés. En tant que Partenaire Amazon, nous réalisons un bénéfice sur les achats remplissant les conditions requises, sans surcoût pour vous. Ces liens n’influencent pas le contenu des conseils.</p></div>"""
     write("a-propos/index.html", page(1, "À propos et méthode | Le Journal Chatisimo", "Comment le Journal Chatisimo vérifie ses informations sur les chats.", body, "", "a-propos/"))
     body = f"""{tool_head('⚖️ Informations légales', 'Mentions légales', '')}
-<div class="prose"><p><strong>Éditeur :</strong> Chatisimo — [nom légal, adresse et numéro d’entreprise à compléter].</p>
+<div class="prose"><p><strong>Éditeur :</strong> Chatisimo, nom commercial de Jorge Concepcion Rodriguez.</p>
+<p><strong>Adresse :</strong> [à compléter]</p>
+<p><strong>Contact :</strong> [à compléter]</p>
+<p><strong>Numéro d’entreprise :</strong> en cours d’attribution.</p>
 <p><strong>Hébergement :</strong> OVH SAS, 2 rue Kellermann, 59100 Roubaix, France.</p>
 <p><strong>Affiliation :</strong> En tant que Partenaire Amazon, l’éditeur réalise un bénéfice sur les achats remplissant les conditions requises.</p>
 <p><strong>Photos :</strong> les photos des races proviennent de Wikimedia Commons, sous licences libres ; l’auteur et la licence sont indiqués sous chaque galerie.</p>
