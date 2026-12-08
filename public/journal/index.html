@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr-BE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le Journal — articles et conseils sur les chats | Chatisimo</title>
+<meta name="description" content="Tous les articles du Journal Chatisimo : comportement, bien-être, vie à la maison, adoption et nouveautés.">
+<link rel="canonical" href="https://journal.chatisimo.com/journal/">
+<meta property="og:title" content="Le Journal — articles et conseils sur les chats | Chatisimo"><meta property="og:description" content="Tous les articles du Journal Chatisimo : comportement, bien-être, vie à la maison, adoption et nouveautés."><meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,700;9..144,800;9..144,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/site.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐾</text></svg>">
+</head>
+<body>
+
+<a class="skip" href="#contenu">Aller au contenu</a>
+<div class="topbar">🧭 Nouveau : <a href="../outils/quel-chat/">le test « Quel chat est fait pour moi ? »</a> — 7 questions, 1 minute</div>
+<header class="site-header"><div class="bar">
+  <a class="logo" href="../"><span class="paw" aria-hidden="true">🐾</span>Chatisimo <em>Journal</em></a>
+  <nav class="nav" id="nav" aria-label="Navigation principale"><a href="../journal/" aria-current="page">Le Journal</a><a href="../races/">Races</a><a href="../outils/">Outils</a><a href="../faq/">FAQ</a><a class="shop" href="https://chatisimo.com">La boutique ↗</a></nav>
+  <a class="icon-btn" href="../recherche/" aria-label="Rechercher dans le site" style="margin-left:auto;text-decoration:none">🔍</a>
+  <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu">☰</button>
+</div></header>
+<main id="contenu">
+<section class="page-head"><span class="sticker teal">📰 Le Journal</span><h1 style="margin-top:16px">Comprendre son chat, <span class="hl">sans idées reçues</span></h1><p class="lead">Chaque article s’appuie sur des sources reconnues, citées en fin de page.</p></section>
+<section class="section" style="margin-top:28px"><div class="opts" role="toolbar" aria-label="Filtrer par rubrique" style="justify-content:center"><button class="chip on" type="button" data-filter="">Tout</button><button class="chip" id="comprendre" type="button" data-filter="comprendre">💬 Comprendre son chat</button><button class="chip" id="bien-etre" type="button" data-filter="bien-etre">🌿 Bien-être et santé</button><button class="chip" id="vivre" type="button" data-filter="vivre">🏡 Vivre avec son chat</button><button class="chip" id="adopter" type="button" data-filter="adopter">🤍 Adopter un chat</button><button class="chip" id="nouveautes" type="button" data-filter="nouveautes">✨ Nouveautés et tendances</button><button class="chip" id="atelier" type="button" data-filter="atelier">🪵 L’Atelier Chatisimo</button></div>
+<div class="grid" id="arts"><a class="card reveal" href="../journal/amenager-coin-repos-chat-salon/" data-rub="vivre">
+  <div class="media"><img src="../img/articles/amenager-coin-repos-chat-salon.jpg" alt="Chat noir et blanc dans un panier bas au sol, à côté du canapé du salon." loading="lazy"></div>
+  <div class="body"><div class="meta"><span class="kicker">Vivre avec son chat</span></div>
+  <h3>Comment aménager un coin repos pour son chat dans le salon ?</h3><p>Repérez les endroits que votre chat choisit déjà et proposez-lui un couchage dégagé, un refuge et des matières faciles à entretenir.</p></div></a><a class="card reveal" href="../journal/choisir-arbre-chat-petit-espace/" data-rub="vivre">
+  <div class="media"><img src="../img/articles/choisir-arbre-chat-petit-espace.jpg" alt="British Shorthair gris sur un arbre à chat compact, avec le socle visible à côté du canapé." loading="lazy"></div>
+  <div class="body"><div class="meta"><span class="kicker">Vivre avec son chat</span></div>
+  <h3>Quel arbre à chat choisir quand on manque de place ?</h3><p>Mesurez l’espace réellement disponible et choisissez des plateformes, des accès et une hauteur adaptés à votre chat.</p></div></a><a class="card reveal" href="../journal/placer-litiere-chat-petit-appartement/" data-rub="vivre">
+  <div class="media"><img src="../img/articles/placer-litiere-chat-petit-appartement.jpg" alt="Chat sortant d’un meuble à litière en bois clair et cannage dans un petit salon lumineux." loading="lazy"></div>
+  <div class="body"><div class="meta"><span class="kicker">Vivre avec son chat</span></div>
+  <h3>Où placer la litière de son chat dans un petit appartement ?</h3><p>Entrée, salle de bain ou recoin du salon ? Choisissez un emplacement calme et accessible en tenant compte des habitudes de votre chat.</p></div></a></div><p id="empty" hidden style="text-align:center;color:var(--muted)">Les premiers articles de cette rubrique arrivent bientôt.</p></section>
+<script>(function(){var cs=document.querySelectorAll('[data-filter]'),cards=document.querySelectorAll('#arts .card'),empty=document.getElementById('empty');
+function f(k){var n=0;cs.forEach(function(c){c.classList.toggle('on',c.dataset.filter===k)});cards.forEach(function(c){var s=!k||c.dataset.rub===k;c.hidden=!s;if(s){n++;c.classList.add('in')}});empty.hidden=n>0}
+cs.forEach(function(c){c.addEventListener('click',function(){f(c.dataset.filter);try{history.replaceState(null,'',c.dataset.filter?'#'+c.dataset.filter:location.pathname)}catch(e){}})});
+if(location.hash)f(location.hash.slice(1));})();</script>
+</main>
+<footer class="site-footer">
+  <div class="cols">
+    <div><a class="logo" href="../"><span class="paw" aria-hidden="true">🐾</span>Chatisimo <em>Journal</em></a>
+    <p style="margin-top:12px">Le guide pour comprendre, choisir et chouchouter son chat. Chaque page cite ses sources : associations félines, vétérinaires et fédérations officielles.</p></div>
+    <div><h4>Rubriques</h4><ul><li><a href="../journal/#comprendre">Comprendre son chat</a></li><li><a href="../journal/#bien-etre">Bien-être et santé</a></li><li><a href="../journal/#vivre">Vivre avec son chat</a></li><li><a href="../journal/#adopter">Adopter un chat</a></li><li><a href="../journal/#nouveautes">Nouveautés et tendances</a></li><li><a href="../journal/#atelier">L’Atelier Chatisimo</a></li></ul></div>
+    <div><h4>Outils</h4><ul><li><a href="../outils/quel-chat/">Quel chat est fait pour moi ?</a></li><li><a href="../outils/age-du-chat/">Âge du chat en âge humain</a></li><li><a href="../outils/plantes-toxiques/">Plantes toxiques pour les chats</a></li><li><a href="../outils/langage-du-chat/">Le langage du chat</a></li><li><a href="../outils/comparateur/">Comparateur de races</a></li><li><a href="../outils/checklist-adoption/">Checklist adoption</a></li><li><a href="../outils/prenoms/">Générateur de prénoms</a></li></ul></div>
+    <div><h4>Le site</h4><ul>
+      <li><a href="../races/">Guide des races</a></li><li><a href="../faq/">Questions fréquentes</a></li>
+      <li><a href="../recherche/">Rechercher</a></li><li><a href="../a-propos/">À propos et méthode</a></li>
+      <li><a href="../mentions-legales/">Mentions légales</a></li><li><a href="https://chatisimo.com">Boutique Chatisimo ↗</a></li></ul></div>
+  </div>
+  <p class="legal">En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises. Les liens vers Amazon sont signalés comme tels.
+  Les informations de ce site sont générales et ne remplacent pas l’avis de votre vétérinaire. © 2026 Chatisimo.</p>
+</footer>
+<aside class="slidein" aria-hidden="true" aria-label="Inscription à la lettre du chat"><button class="x" type="button" aria-label="Fermer">✕</button>
+<h3>💌 La lettre du chat</h3><p>Une fois par mois : nos nouveaux conseils, les nouvelles races du guide et les nouveautés de la boutique.</p>
+<form data-letter="" action="#" method="post"><label class="sr" for="sl-mail">Votre e-mail</label><input id="sl-mail" type="email" name="email" placeholder="votre@email.be" required><button class="btn btn-coral" type="submit" style="min-height:46px;padding:8px 18px">OK</button></form></aside>
+<script src="../js/site.js" defer></script>
+
+</body>
+</html>

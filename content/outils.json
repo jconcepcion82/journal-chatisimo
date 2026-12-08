@@ -1,0 +1,124 @@
+{
+ "age": {
+  "source": {"titre": "International Cat Care — How to tell your cat's age in human years", "url": "https://icatcare.org/articles/how-to-tell-your-cats-age-in-human-years"},
+  "mois": [[1,1],[2,2],[3,4],[4,6],[5,8],[6,10],[7,12],[12,15],[18,21],[24,24]],
+  "ans": [[2,24],[3,28],[4,32],[5,36],[6,40],[7,44],[8,48],[9,52],[10,56],[11,60],[12,64],[13,68],[14,72],[15,76],[16,80],[17,84],[18,88],[19,92],[20,96],[21,100],[22,104],[23,108],[24,112],[25,116]],
+  "stades": [
+   {"de": 0, "a": 6, "nom": "Chaton", "txt": "Il grandit vite et découvre le monde : la socialisation est essentielle pour en faire un adulte confiant."},
+   {"de": 7, "a": 24, "nom": "Junior", "txt": "L’équivalent de l’adolescence : il atteint sa taille adulte et développe ses instincts."},
+   {"de": 25, "a": 83, "nom": "Adulte", "txt": "Il est mature physiquement et dans son comportement."},
+   {"de": 84, "a": 131, "nom": "Mature", "txt": "L’équivalent d’un humain de 45 à 55 ans environ ; souvent un peu moins actif."},
+   {"de": 132, "a": 179, "nom": "Senior", "txt": "Moins actif : un bac à rebord bas ou une rampe vers son couchage préféré peuvent l’aider."},
+   {"de": 180, "a": 400, "nom": "Super senior", "txt": "Surveillez les petits changements de comportement : ils peuvent signaler que quelque chose ne va pas."}
+  ]
+ },
+ "plantes": {
+  "sources": [
+   {"titre": "ASPCA — Liste des plantes toxiques et non toxiques pour les chats", "url": "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list"},
+   {"titre": "ASPCA — Fleurs et plantes toxiques : l’avis des experts", "url": "https://www.aspca.org/news/do-you-know-which-flowers-and-plants-are-toxic-pets-our-experts-explain"}
+  ],
+  "liste": [
+   {"nom": "Lys (Lilium) et hémérocalles (Hemerocallis)", "alias": "lys de Pâques, lys tigré, lys oriental, Stargazer, lis", "statut": "danger", "note": "Mortel pour les chats selon l’ASPCA : même une petite quantité de pollen peut provoquer une insuffisance rénale. À bannir de la maison, y compris dans les bouquets."},
+   {"nom": "Arum / calla (Zantedeschia)", "alias": "calla, arum d’Éthiopie", "statut": "toxique"},
+   {"nom": "Amaryllis", "alias": "lis belladone", "statut": "toxique"},
+   {"nom": "Tulipe", "alias": "bulbes de tulipe", "statut": "toxique"},
+   {"nom": "Jonquille / narcisse", "alias": "jonquille, narcisse", "statut": "toxique"},
+   {"nom": "Jacinthe", "alias": "jacinthe de jardin", "statut": "toxique"},
+   {"nom": "Azalée / rhododendron", "alias": "azalée, rhododendron", "statut": "toxique"},
+   {"nom": "Cyclamen", "alias": "", "statut": "toxique"},
+   {"nom": "Chrysanthème", "alias": "marguerite (chrysanthème), mum", "statut": "toxique"},
+   {"nom": "Poinsettia", "alias": "étoile de Noël", "statut": "toxique"},
+   {"nom": "Laurier-rose", "alias": "oléandre", "statut": "toxique"},
+   {"nom": "Cycas / sagoutier", "alias": "palmier sagou, cycas", "statut": "toxique"},
+   {"nom": "Aloe vera", "alias": "aloès", "statut": "toxique"},
+   {"nom": "Pothos", "alias": "lierre du diable, epipremnum", "statut": "toxique"},
+   {"nom": "Philodendron", "alias": "", "statut": "toxique"},
+   {"nom": "Monstera", "alias": "faux philodendron, plante gruyère", "statut": "toxique"},
+   {"nom": "Dieffenbachia", "alias": "canne des muets", "statut": "toxique"},
+   {"nom": "Spathiphyllum", "alias": "fleur de lune, lys de la paix", "statut": "toxique"},
+   {"nom": "Sansevieria", "alias": "langue de belle-mère, plante serpent", "statut": "toxique"},
+   {"nom": "Dracaena", "alias": "dragonnier, plante maïs", "statut": "toxique"},
+   {"nom": "Ficus benjamina", "alias": "figuier pleureur", "statut": "toxique"},
+   {"nom": "Lierre (Hedera helix)", "alias": "lierre grimpant", "statut": "toxique"},
+   {"nom": "Kalanchoe", "alias": "", "statut": "toxique"},
+   {"nom": "Arbre de jade (Crassula)", "alias": "plante de jade, crassula", "statut": "toxique"},
+   {"nom": "Fougère asperge", "alias": "asparagus", "statut": "toxique"},
+   {"nom": "Bégonia", "alias": "", "statut": "toxique"},
+   {"nom": "Eucalyptus", "alias": "", "statut": "toxique"},
+   {"nom": "Lavande", "alias": "", "statut": "toxique"},
+   {"nom": "Menthe", "alias": "", "statut": "toxique"},
+   {"nom": "Persil", "alias": "", "statut": "toxique"},
+   {"nom": "Gardénia", "alias": "jasmin du Cap", "statut": "toxique"},
+   {"nom": "Tradescantia", "alias": "misère, éphémère", "statut": "toxique"},
+   {"nom": "Plante araignée (Chlorophytum)", "alias": "chlorophytum, phalangère", "statut": "ok"},
+   {"nom": "Fougère de Boston", "alias": "nephrolepis", "statut": "ok"},
+   {"nom": "Orchidée papillon (Phalaenopsis)", "alias": "orchidée", "statut": "ok"},
+   {"nom": "Calathea / maranta", "alias": "plante prière", "statut": "ok"},
+   {"nom": "Palmier Areca", "alias": "palmier doré, dypsis", "statut": "ok"},
+   {"nom": "Palmier de salon (Chamaedorea)", "alias": "chamaedorea, palmier bambou", "statut": "ok"},
+   {"nom": "Pachira", "alias": "arbre à argent, money tree", "statut": "ok"},
+   {"nom": "Peperomia", "alias": "", "statut": "ok"},
+   {"nom": "Haworthia", "alias": "haworthia zébrée", "statut": "ok"},
+   {"nom": "Cactus de Noël (Schlumbergera)", "alias": "cactus de Pâques", "statut": "ok"},
+   {"nom": "Violette africaine (Saintpaulia)", "alias": "saintpaulia", "statut": "ok"},
+   {"nom": "Pied d’éléphant (Beaucarnea)", "alias": "beaucarnea, ponytail", "statut": "ok"},
+   {"nom": "Hoya", "alias": "fleur de porcelaine", "statut": "ok"},
+   {"nom": "Pilea", "alias": "plante à monnaie chinoise", "statut": "ok"},
+   {"nom": "Rose", "alias": "rosier", "statut": "ok"},
+   {"nom": "Tournesol", "alias": "", "statut": "ok"},
+   {"nom": "Gerbera", "alias": "marguerite du Transvaal", "statut": "ok"},
+   {"nom": "Hibiscus", "alias": "", "statut": "ok"},
+   {"nom": "Basilic", "alias": "", "statut": "ok"},
+   {"nom": "Romarin", "alias": "", "statut": "ok"},
+   {"nom": "Thym", "alias": "", "statut": "ok"}
+  ]
+ },
+ "langage": {
+  "sources": [
+   {"titre": "Cats Protection — Comprendre le langage corporel du chat", "url": "https://www.cats.org.uk/help-and-advice/cat-body-language"},
+   {"titre": "RSPCA — « Que me dit mon chat ? »", "url": "https://nextgen.rspca.org.uk/animal-care/cat-body-language"},
+   {"titre": "Université d’Édimbourg (école vétérinaire) — Feline body language (PDF)", "url": "https://vet.ed.ac.uk/sites/default/files/2024-09/Feline%20body%20language.pdf"},
+   {"titre": "Petplan × Nicky Trevorrow (Cats Protection) — Understanding cat body language", "url": "https://www.petplan.co.uk/pet-information/cat/advice/understanding-cat-language/"}
+  ],
+  "signaux": [
+   {"zone": "Queue", "ico": "〰️", "signe": "Queue dressée, bout légèrement recourbé", "sens": "Un salut chaleureux : il est content de vous voir.", "humeur": "content"},
+   {"zone": "Yeux", "ico": "😌", "signe": "Clignement lent des yeux", "sens": "Signe d’un chat détendu et en confiance. Répondez par un clignement lent en tournant doucement la tête.", "humeur": "content"},
+   {"zone": "Corps", "ico": "🫧", "signe": "Corps souple, poil lisse, respiration calme", "sens": "Il se sent bien et en sécurité.", "humeur": "content"},
+   {"zone": "Oreilles", "ico": "👂", "signe": "Oreilles dressées vers l’avant", "sens": "Curiosité : quelque chose a attiré son attention.", "humeur": "curieux"},
+   {"zone": "Voix", "ico": "🎵", "signe": "Ronronnement", "sens": "Souvent du bien-être… mais un chat peut aussi ronronner quand il a mal ou qu’il est stressé. Regardez le reste du corps.", "humeur": "attention"},
+   {"zone": "Corps", "ico": "🐾", "signe": "Accroupi, arrière-train qui remue de gauche à droite", "sens": "Il se prépare à bondir : c’est le moment du jeu ou de la chasse.", "humeur": "joueur"},
+   {"zone": "Corps", "ico": "🙃", "signe": "Couché sur le dos", "sens": "Ce n’est pas toujours une invitation aux caresses sur le ventre : la position peut être défensive, avec griffes et morsures à la clé.", "humeur": "attention"},
+   {"zone": "Corps", "ico": "😟", "signe": "Corps tendu et ramassé, tête basse, queue collée au corps", "sens": "Il est inquiet. Laissez-le se réfugier dans sa cachette sans le forcer.", "humeur": "inquiet"},
+   {"zone": "Oreilles", "ico": "✈️", "signe": "Oreilles plaquées en arrière", "sens": "Peur ou irritation : donnez-lui de l’espace.", "humeur": "inquiet"},
+   {"zone": "Yeux", "ico": "⚫", "signe": "Pupilles très dilatées", "sens": "Souvent un signe de peur ou de forte excitation, selon le contexte.", "humeur": "inquiet"},
+   {"zone": "Regard", "ico": "👀", "signe": "Regard fixe et direct", "sens": "Entre chats, fixer peut être perçu comme une provocation. Préférez un regard indirect et des clignements lents.", "humeur": "attention"},
+   {"zone": "Voix", "ico": "🤫", "signe": "Bruits en « sss » (comme « minou-minou » sifflé)", "sens": "Ils ressemblent à un feulement pour le chat. Parlez-lui plutôt d’une voix douce et posée.", "humeur": "attention"}
+  ]
+ },
+ "adoption": {
+  "sources": [
+   {"titre": "Cats Protection — Accueillir un chaton : la liste essentielle", "url": "https://www.cats.org.uk/help-and-advice/getting-a-cat/bringing-a-new-kitten-home"},
+   {"titre": "Cats Protection — Préparer la maison pour un chat", "url": "https://www.cats.org.uk/help-and-advice/getting-a-cat/preparing-for-a-cat"},
+   {"titre": "Bruxelles Environnement — Stériliser et identifier son chat", "url": "https://environnement.brussels/citoyen/lenvironnement-bruxelles/veiller-au-bien-etre-animal/sterilisez-et-identifiez-votre-chat-pour-son-bien-etre-et-sa-securite"},
+   {"titre": "Wallonie — Identifier et enregistrer son chien ou son chat", "url": "https://wallonie.be/fr/demarches/identifier-ou-enregistrer-son-chien-ou-son-chat"}
+  ],
+  "groupes": [
+   {"titre": "Le matériel", "ico": "🛒", "items": ["Gamelles séparées pour l’eau et la nourriture", "Un bac à litière et une litière adaptée", "Un griffoir solide", "Des endroits en hauteur sûrs", "Un couchage et une cachette", "Des outils de toilettage", "Une caisse de transport solide et bien aérée", "Des jouets robustes, sans petites pièces ni fils qui pendent"]},
+   {"titre": "Sécuriser la maison", "ico": "🏠", "items": ["Fermer fenêtres et portes donnant sur l’extérieur", "Jamais d’accès au balcon pour un chaton", "Boucher les espaces derrière les meubles et l’électroménager", "Garder lave-linge, sèche-linge et placards fermés", "Ranger ou protéger câbles et fils", "Retirer les plantes toxiques (pas de lys dans la maison)", "Mettre sous clé médicaments et produits ménagers", "Garder les boissons chaudes hors de portée", "Abaisser le couvercle des toilettes"]},
+   {"titre": "Santé et démarches en Belgique", "ico": "🩺", "items": ["Prendre rendez-vous chez le vétérinaire pour un bilan", "Vaccins, vermifuge et antiparasitaire à jour", "Puce électronique et enregistrement dans CatID (obligatoires en Belgique)", "Stérilisation : obligatoire à Bruxelles et en Wallonie (vérifiez les règles de votre région)"]},
+   {"titre": "Les premiers jours", "ico": "💛", "items": ["Échanger une couverture à l’odeur du chaton avant son arrivée", "Lui préparer une pièce calme pour commencer", "Éviter les nombreuses visites au début", "Le garder à l’intérieur les premières semaines"]}
+  ]
+ },
+ "faq": [
+  {"q": "Un an de chat, c’est sept ans humains ?", "r": "Non. Selon International Cat Care, un chat d’un an équivaut à environ 15 ans humains, un chat de 2 ans à 24 ans, puis on ajoute environ 4 ans par année. Essayez notre calculateur d’âge.", "lien": "outils/age-du-chat/", "src": "https://icatcare.org/articles/how-to-tell-your-cats-age-in-human-years"},
+  {"q": "Les lys sont-ils vraiment dangereux pour les chats ?", "r": "Oui. L’ASPCA indique que les lys (Lilium) et les hémérocalles peuvent être mortels pour les chats ; même un peu de pollen peut provoquer une insuffisance rénale. En cas de contact, appelez immédiatement votre vétérinaire.", "lien": "outils/plantes-toxiques/", "src": "https://www.aspca.org/news/do-you-know-which-flowers-and-plants-are-toxic-pets-our-experts-explain"},
+  {"q": "Pourquoi mon chat me cligne-t-il lentement des yeux ?", "r": "C’est un signe de détente et de confiance. Vous pouvez lui répondre par un clignement lent en tournant doucement la tête.", "lien": "outils/langage-du-chat/", "src": "https://www.cats.org.uk/help-and-advice/cat-body-language"},
+  {"q": "Un chat qui ronronne est-il toujours content ?", "r": "Pas toujours. Le ronronnement accompagne souvent le bien-être, mais un chat peut aussi ronronner quand il a mal ou qu’il est stressé. Observez le reste de son corps.", "lien": "outils/langage-du-chat/", "src": "https://nextgen.rspca.org.uk/animal-care/cat-body-language"},
+  {"q": "Combien de bacs à litière faut-il avec plusieurs chats ?", "r": "Le repère courant est un bac par chat, plus un, placés à des endroits différents de la maison.", "lien": "journal/placer-litiere-chat-petit-appartement/", "src": "https://www.cats.org.uk/help-and-advice/cat-behaviour/toileting"},
+  {"q": "Où placer la gamelle d’eau ?", "r": "Dans un endroit calme, à l’écart de la litière et, si possible, de la nourriture. Avec plusieurs chats, prévoyez plusieurs points d’eau.", "lien": "journal/bol-ou-fontaine-eau-chat/", "src": "https://icatcare.org/resources/cat-carer-guide-encouraging-your-cat-to-drink.pdf"},
+  {"q": "La puce électronique est-elle obligatoire en Belgique ?", "r": "Oui : en Belgique, les chats doivent être identifiés par puce et enregistrés dans CatID. À Bruxelles, cela doit être fait avant 12 semaines, et la stérilisation avant 6 mois. Vérifiez les règles précises de votre région.", "lien": "outils/checklist-adoption/", "src": "https://environnement.brussels/citoyen/lenvironnement-bruxelles/veiller-au-bien-etre-animal/sterilisez-et-identifiez-votre-chat-pour-son-bien-etre-et-sa-securite"},
+  {"q": "Le Sphynx est-il un chat sans allergie ?", "r": "Non. Selon la TICA, le Sphynx n’est pas hypoallergénique : certaines personnes allergiques réagissent moins, d’autres réagissent quand même. Un test sur place avant l’adoption est indispensable.", "lien": "races/sphynx/", "src": "https://tica.org/breed/sphynx/"},
+  {"q": "Quelle race choisir pour un appartement ?", "r": "Tout dépend de votre rythme de vie : présence à la maison, envie de jeux, temps pour le brossage. Notre test compare vos réponses aux profils officiels des races.", "lien": "outils/quel-chat/", "src": ""},
+  {"q": "Faut-il garder un nouveau chat à l’intérieur au début ?", "r": "Oui, pendant quelques semaines : il s’habitue à sa nouvelle maison et y dépose son odeur, ce qui l’aide à revenir quand il sortira.", "lien": "outils/checklist-adoption/", "src": "https://www.cats.org.uk/cats-blog/9-things-to-know-before-getting-your-first-cat"}
+ ]
+}

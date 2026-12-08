@@ -1,0 +1,42 @@
+{
+  "name": "Le Journal Chatisimo",
+  "base_url": "https://journal.chatisimo.com",
+  "shop_url": "https://chatisimo.com",
+  "atelier_url": "https://chatisimo.com/pages/atelier-chatisimo",
+  "amazon_domain": "www.amazon.com.be",
+  "amazon_tag": "",
+  "rubriques": {
+    "comprendre": {
+      "nom": "Comprendre son chat",
+      "ico": "💬",
+      "desc": "Langage, affection, comportement et émotions."
+    },
+    "bien-etre": {
+      "nom": "Bien-être et santé",
+      "ico": "🌿",
+      "desc": "Alimentation, hydratation, sommeil et signes à surveiller."
+    },
+    "vivre": {
+      "nom": "Vivre avec son chat",
+      "ico": "🏡",
+      "desc": "Appartement, jeux, griffades, litière, cohabitation."
+    },
+    "adopter": {
+      "nom": "Adopter un chat",
+      "ico": "🤍",
+      "desc": "Bien choisir, l’arrivée à la maison, les premières semaines."
+    },
+    "nouveautes": {
+      "nom": "Nouveautés et tendances",
+      "ico": "✨",
+      "desc": "Études récentes et ce qui change dans le monde du chat."
+    },
+    "atelier": {
+      "nom": "L’Atelier Chatisimo",
+      "ico": "🪵",
+      "desc": "Créations personnalisées et coulisses de l’atelier."
+    }
+  },
+  "newsletter_action": "",
+  "tagline": "Le guide pour comprendre, choisir et chouchouter son chat."
+}

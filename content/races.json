@@ -1,0 +1,405 @@
+{
+ "checked": "2026-12-08",
+ "races": [
+  {
+   "slug": "maine-coon",
+   "nom": "Maine Coon",
+   "accroche": "Le grand doux qui vous suit de pièce en pièce.",
+   "origine": "États-Unis (Maine)",
+   "gabarit": "Grand",
+   "poids_f": "environ 4 à 7 kg",
+   "poids_m": "environ 6 à 10 kg",
+   "poids_note": "Les fourchettes publiées varient, même au sein de la TICA (de 13–18 lb à 18–22 lb pour les mâles). Chaque chat est différent : votre vétérinaire reste la référence pour son poids idéal.",
+   "maturite": "Taille adulte atteinte vers 3 à 5 ans",
+   "esperance": "12,5 ans et plus",
+   "pelage": "Mi-long, épais et résistant à l’eau, plus long sur la collerette, le ventre et la culotte",
+   "entretien": "Un peigne par semaine suffit souvent ; certains pelages cotonneux demandent un peignage quotidien.",
+   "caractere": [
+    "Doux, sociable et peu exigeant en attention",
+    "Aime « aider » et suivre ses humains, sans forcément être un chat de genoux",
+    "S’entend généralement bien avec les enfants, les chiens et les autres chats",
+    "Miaule peu : il préfère de petits trilles et gazouillis"
+   ],
+   "bon_a_savoir": "Grand chat, grands besoins : prévoyez un arbre à chat très stable et une litière spacieuse. Les éleveurs sérieux font dépister la cardiomyopathie hypertrophique (HCM).",
+   "scores": {
+    "energie": 3,
+    "calin": 3,
+    "entretien": 3,
+    "voix": 1,
+    "enfants": 5,
+    "seul": 3,
+    "espace": 4
+   },
+   "sources": [
+    {
+     "titre": "TICA — Maine Coon (caractère, poids, entretien, santé)",
+     "url": "https://tica.org/breed/maine-coon/"
+    },
+    {
+     "titre": "TICA — Standard officiel de la race (PDF)",
+     "url": "https://tica.org/wp-content/uploads/2025/04/MaineCoonMCP.pdf"
+    }
+   ]
+  },
+  {
+   "slug": "ragdoll",
+   "nom": "Ragdoll",
+   "accroche": "La « poupée de chiffon » qui se détend dans vos bras.",
+   "origine": "États-Unis (Californie)",
+   "gabarit": "Grand",
+   "poids_f": "environ 4,5 à 7 kg",
+   "poids_m": "environ 7 à 9 kg",
+   "poids_note": "Fourchettes de la TICA (femelles 10–15 lb, mâles 15–20 lb). Chaque chat est différent : votre vétérinaire reste la référence pour son poids idéal.",
+   "maturite": "Taille adulte atteinte vers 4 ans, couleur définitive vers 3 ans",
+   "esperance": "Beaucoup vivent jusqu’au milieu ou à la fin de l’adolescence (15 ans et plus), selon la génétique et les soins",
+   "pelage": "Mi-long, soyeux, texture proche du lapin, yeux bleus",
+   "entretien": "Brossage ou peignage au moins une fois par semaine, en allant jusqu’à la peau ; attention aux nœuds sous les pattes en période de mue.",
+   "caractere": [
+    "Calme, affectueux et plutôt silencieux",
+    "Se laisse souvent porter et devient tout mou dans les bras",
+    "Tolérant avec les enfants et les autres animaux",
+    "Joueur quand il est jeune, puis plus posé"
+   ],
+   "bon_a_savoir": "Si vous cherchez un chat très actif ou bavard, ce n’est probablement pas la bonne race. Il a tendance à prendre du poids : le jeu interactif est important.",
+   "scores": {
+    "energie": 2,
+    "calin": 5,
+    "entretien": 3,
+    "voix": 1,
+    "enfants": 5,
+    "seul": 2,
+    "espace": 3
+   },
+   "sources": [
+    {
+     "titre": "TICA — Ragdoll (caractère, poids, entretien, santé)",
+     "url": "https://tica.org/breed/ragdoll/"
+    },
+    {
+     "titre": "TICA — Standard officiel de la race (PDF)",
+     "url": "https://tica.org/wp-content/uploads/2025/04/Ragdoll.pdf"
+    }
+   ]
+  },
+  {
+   "slug": "british-shorthair",
+   "nom": "British Shorthair",
+   "accroche": "Le nounours tranquille, indépendant et fidèle.",
+   "origine": "Grande-Bretagne",
+   "gabarit": "Moyen à grand",
+   "poids_f": "environ 3,5 à 5 kg",
+   "poids_m": "environ 4,5 à 7 kg",
+   "poids_note": "Fourchettes de la TICA (femelles 8–11 lb, mâles 10–16 lb). Chaque chat est différent : votre vétérinaire reste la référence pour son poids idéal.",
+   "maturite": "Chat trapu et musclé, à la croissance lente",
+   "esperance": "12 à 20 ans selon les origines et les conditions de vie",
+   "pelage": "Court, très dense et ferme au toucher ; le bleu (gris) est la couleur la plus connue",
+   "entretien": "Un peigne à dents larges une fois par semaine ; un peu plus pendant les mues de printemps et d’automne.",
+   "caractere": [
+    "Calme, discret et un peu réservé au début",
+    "Aime être près de vous sur le canapé, sans être un chat de genoux",
+    "Tolérant avec les enfants et les chiens, mais n’aime pas être porté",
+    "Supporte bien sa propre compagnie en votre absence"
+   ],
+   "bon_a_savoir": "Il aime manger et bouge peu : surveillez les portions et proposez des jeux pour éviter le surpoids.",
+   "scores": {
+    "energie": 1,
+    "calin": 3,
+    "entretien": 1,
+    "voix": 1,
+    "enfants": 4,
+    "seul": 5,
+    "espace": 2
+   },
+   "sources": [
+    {
+     "titre": "TICA — British Shorthair (caractère, poids, entretien, santé)",
+     "url": "https://tica.org/breed/british-shorthair/"
+    },
+    {
+     "titre": "TICA — Standard officiel de la race (PDF)",
+     "url": "https://tica.org/wp-content/uploads/2024/02/BritishSHLH.pdf"
+    }
+   ]
+  },
+  {
+   "slug": "sacre-de-birmanie",
+   "nom": "Sacré de Birmanie",
+   "accroche": "Les yeux saphir et les « gants » blancs d’un chat « velcro ».",
+   "origine": "Reconnu d’abord en France (années 1920)",
+   "gabarit": "Moyen à grand",
+   "poids_f": "environ 5,5 kg (repère TICA)",
+   "poids_m": "environ 5,5 kg et plus (repère TICA)",
+   "poids_note": "La TICA donne un repère d’environ 12 lb et précise que les mâles sont nettement plus grands que les femelles. Chaque chat est différent : votre vétérinaire reste la référence pour son poids idéal.",
+   "maturite": "Chat long, à l’ossature solide",
+   "esperance": "9 à 15 ans et plus",
+   "pelage": "Mi-long, soyeux, sans sous-poil : il s’emmêle peu ; pattes blanches (« gants ») et yeux bleus",
+   "entretien": "Un peigne métallique une fois par semaine, un peu plus au printemps pendant la mue.",
+   "caractere": [
+    "Doux, affectueux et très attaché à ses humains",
+    "Surnommé le chat « velcro » : il vous suit toute la journée",
+    "Voix douce ; il « parle » davantage si on lui répond",
+    "Joueur et curieux, il aime les jouets qui font réfléchir"
+   ],
+   "bon_a_savoir": "Il apprécie la compagnie : idéal si quelqu’un est souvent à la maison.",
+   "scores": {
+    "energie": 3,
+    "calin": 5,
+    "entretien": 2,
+    "voix": 2,
+    "enfants": 5,
+    "seul": 2,
+    "espace": 2
+   },
+   "sources": [
+    {
+     "titre": "TICA — Birman / Sacré de Birmanie (caractère, poids, entretien)",
+     "url": "https://tica.org/breed/birman/"
+    },
+    {
+     "titre": "TICA — Standard officiel de la race (PDF)",
+     "url": "https://tica.org/wp-content/uploads/2024/02/bi.pdf"
+    }
+   ]
+  },
+  {
+   "slug": "bengal",
+   "nom": "Bengal",
+   "accroche": "Un look de petit léopard et une énergie débordante.",
+   "origine": "États-Unis",
+   "gabarit": "Moyen à grand, très musclé",
+   "poids_f": "environ 2,7 à 5,5 kg",
+   "poids_m": "environ 4 à 7 kg",
+   "poids_note": "Fourchettes de la TICA (femelles environ 6–12 lb, mâles environ 9–15 lb). Chaque chat est différent : votre vétérinaire reste la référence pour son poids idéal.",
+   "maturite": "Taille adulte atteinte vers 2 ans",
+   "esperance": "12 à 20 ans selon l’environnement et l’alimentation",
+   "pelage": "Court, doux et dense, tacheté (rosettes) ou marbré, parfois pailleté",
+   "entretien": "Peu d’entretien pour le poil court ; un brossage pendant la mue de printemps.",
+   "caractere": [
+    "Très énergique, curieux et intelligent",
+    "Adore grimper, explorer et apprendre des tours (rapporter, harnais)",
+    "Veut être là où il se passe quelque chose",
+    "Câlin… surtout quand il l’a décidé"
+   ],
+   "bon_a_savoir": "Si vous voulez un chat qui reste au sol et au calme, le Bengal n’est probablement pas fait pour vous. Prévoyez beaucoup de jeu, de hauteur et d’occupations.",
+   "scores": {
+    "energie": 5,
+    "calin": 3,
+    "entretien": 1,
+    "voix": 3,
+    "enfants": 4,
+    "seul": 1,
+    "espace": 5
+   },
+   "sources": [
+    {
+     "titre": "TICA — Bengal (caractère, poids, entretien, santé)",
+     "url": "https://tica.org/breed/bengal/"
+    },
+    {
+     "titre": "TICA — Standard officiel de la race (PDF)",
+     "url": "https://tica.org/wp-content/uploads/2024/02/bg.pdf"
+    }
+   ]
+  },
+  {
+   "slug": "persan",
+   "nom": "Persan",
+   "accroche": "Le grand calme au pelage de soie.",
+   "origine": "Inconnue (race très ancienne, montrée dès les premières expositions britanniques)",
+   "gabarit": "Moyen, paraît plus grand grâce à sa fourrure",
+   "poids_f": "non précisé par la TICA",
+   "poids_m": "non précisé par la TICA (mâles plus grands)",
+   "poids_note": "La TICA ne publie pas de fourchette de poids pour le Persan : elle le décrit comme un chat de taille moyenne, trapu et musclé. Votre vétérinaire reste la référence pour son poids idéal.",
+   "maturite": "Corps court et trapu, pattes courtes",
+   "esperance": "8 à 11 ans selon la TICA",
+   "pelage": "Long, abondant et flottant, avec une épaisse collerette",
+   "entretien": "Peignage quotidien au peigne métallique indispensable, bains réguliers et nettoyage quotidien des yeux.",
+   "caractere": [
+    "Doux, calme et plutôt silencieux",
+    "Aime un environnement paisible et les manipulations délicates",
+    "Communique surtout avec ses grands yeux expressifs",
+    "Préfère rester au sol plutôt que d’escalader les meubles"
+   ],
+   "bon_a_savoir": "Son pelage demande du temps chaque jour. Les éleveurs sérieux font dépister notamment la polykystose rénale (PKD) et les problèmes respiratoires et oculaires.",
+   "scores": {
+    "energie": 1,
+    "calin": 3,
+    "entretien": 5,
+    "voix": 1,
+    "enfants": 4,
+    "seul": 4,
+    "espace": 1
+   },
+   "sources": [
+    {
+     "titre": "TICA — Persan (caractère, entretien, santé)",
+     "url": "https://tica.org/breed/persian/"
+    },
+    {
+     "titre": "TICA — Standard officiel de la race (PDF)",
+     "url": "https://tica.org/wp-content/uploads/2025/04/Persian.pdf"
+    }
+   ]
+  },
+  {
+   "slug": "siamois",
+   "nom": "Siamois",
+   "accroche": "Le grand bavard qui a toujours le dernier mot.",
+   "origine": "Ancien Siam (actuelle Thaïlande)",
+   "gabarit": "Moyen, élancé et musclé",
+   "poids_f": "environ 2,3 à 3,6 kg",
+   "poids_m": "environ 3,6 à 5,4 kg",
+   "poids_note": "Fourchettes de la TICA (femelles environ 5–8 lb, mâles environ 8–12 lb). Votre vétérinaire reste la référence pour son poids idéal.",
+   "maturite": "Silhouette longue et fine",
+   "esperance": "10 ans et plus ; beaucoup vivent plus longtemps que la moyenne, parfois au-delà de 20 ans",
+   "pelage": "Très court, brillant et fin ; masque et extrémités foncés, yeux bleus",
+   "entretien": "Un peigne par semaine suffit ; il associe souvent le brossage à un moment de tendresse.",
+   "caractere": [
+    "Très sociable, actif et intelligent",
+    "Célèbre pour sa voix : il « parle » beaucoup",
+    "Supporte mal de rester seul longtemps",
+    "Aime les hauteurs, les jeux de réflexion et peut apprendre à rapporter"
+   ],
+   "bon_a_savoir": "Idéal si vous aimez un chat qui interagit toute la journée. Signalez au vétérinaire qu’il s’agit d’un Siamois avant une anesthésie : la TICA indique une sensibilité possible.",
+   "scores": {
+    "energie": 5,
+    "calin": 5,
+    "entretien": 1,
+    "voix": 5,
+    "enfants": 5,
+    "seul": 1,
+    "espace": 4
+   },
+   "sources": [
+    {
+     "titre": "TICA — Siamois (caractère, poids, santé)",
+     "url": "https://tica.org/breed/siamese/"
+    },
+    {
+     "titre": "TICA — Standard officiel de la race (PDF)",
+     "url": "https://tica.org/wp-content/uploads/2018/08/si.pdf"
+    }
+   ]
+  },
+  {
+   "slug": "chartreux",
+   "nom": "Chartreux",
+   "accroche": "Le chat bleu français au sourire tranquille.",
+   "origine": "France",
+   "gabarit": "Moyen à grand, robuste sur des pattes fines",
+   "poids_f": "plus légère que le mâle",
+   "poids_m": "adultes : environ 5,4 à 7,3 kg (mâles nettement plus grands)",
+   "poids_note": "La TICA indique 12–16 lb pour les adultes matures et précise que les mâles sont beaucoup plus grands que les femelles. Votre vétérinaire reste la référence pour son poids idéal.",
+   "maturite": "Mâles plus lents à atteindre leur maturité",
+   "esperance": "8 à 13 ans et plus",
+   "pelage": "Uniquement bleu-gris, épais et laineux, déperlant ; grands yeux orange",
+   "entretien": "Peignage régulier, surtout aux changements de saison, quand il perd son sous-poil.",
+   "caractere": [
+    "Calme, doux et attaché à ses humains",
+    "Voix discrète : il pousse parfois de petits pépiements",
+    "Joueur et intelligent, mais garde les pattes au sol",
+    "Bon avec les enfants, les autres animaux et les personnes âgées"
+   ],
+   "bon_a_savoir": "Son calme lui permet de rester seul à la maison plus facilement que certaines races très sociables.",
+   "scores": {
+    "energie": 2,
+    "calin": 3,
+    "entretien": 3,
+    "voix": 1,
+    "enfants": 5,
+    "seul": 4,
+    "espace": 2
+   },
+   "sources": [
+    {
+     "titre": "TICA — Chartreux (caractère, poids, entretien)",
+     "url": "https://tica.org/breed/chartreux/"
+    },
+    {
+     "titre": "TICA — Standard officiel de la race (PDF)",
+     "url": "https://tica.org/wp-content/uploads/2024/02/cx.pdf"
+    }
+   ]
+  },
+  {
+   "slug": "sphynx",
+   "nom": "Sphynx",
+   "accroche": "Le chat « velcro » à la peau de chamois.",
+   "origine": "Canada",
+   "gabarit": "Moyen, musclé, ventre rond",
+   "poids_f": "environ 3,2 à 4,5 kg",
+   "poids_m": "environ 3,6 à 5,4 kg",
+   "poids_note": "Fourchettes de la TICA (femelles 7–10 lb, mâles 8–12 lb). Votre vétérinaire reste la référence pour son poids idéal.",
+   "maturite": "Grand appétit et métabolisme élevé",
+   "esperance": "7 à 15 ans",
+   "pelage": "Presque nu : un fin duvet donne une texture de peau de chamois",
+   "entretien": "Bain doux tous les quelques mois (pas chaque semaine), nettoyage hebdomadaire des oreilles ; à protéger du soleil et du froid.",
+   "caractere": [
+    "Extrêmement affectueux et curieux",
+    "Veut être avec ses humains en permanence, dort souvent sous la couette",
+    "Accueille volontiers les visiteurs",
+    "S’entend généralement bien avec les chiens, les enfants et les autres animaux"
+   ],
+   "bon_a_savoir": "Il n’est pas hypoallergénique : certaines personnes allergiques réagissent moins, d’autres réagissent quand même. Un test sur place avant l’adoption est indispensable.",
+   "scores": {
+    "energie": 4,
+    "calin": 5,
+    "entretien": 3,
+    "voix": 3,
+    "enfants": 5,
+    "seul": 1,
+    "espace": 3
+   },
+   "sources": [
+    {
+     "titre": "TICA — Sphynx (caractère, poids, soins, allergies)",
+     "url": "https://tica.org/breed/sphynx/"
+    },
+    {
+     "titre": "TICA — Standard officiel de la race (PDF)",
+     "url": "https://tica.org/wp-content/uploads/2025/04/Sphynx.pdf"
+    }
+   ]
+  },
+  {
+   "slug": "norvegien",
+   "nom": "Chat des forêts norvégiennes",
+   "accroche": "Le grimpeur viking au pelage d’hiver.",
+   "origine": "Norvège",
+   "gabarit": "Moyen à grand, très musclé",
+   "poids_f": "environ 3,6 à 5,4 kg",
+   "poids_m": "environ 5,4 à 8,2 kg",
+   "poids_note": "Fourchettes de la TICA (femelles 8–12 lb, mâles 12–18 lb). Votre vétérinaire reste la référence pour son poids idéal.",
+   "maturite": "Maturité complète parfois seulement vers 5 ans",
+   "esperance": "13 ans et plus",
+   "pelage": "Mi-long, déperlant, avec un sous-poil laineux ; plus court en été",
+   "entretien": "Un peignage par semaine suffit en général, un peu plus au printemps pendant la mue.",
+   "caractere": [
+    "Doux, loyal et intelligent",
+    "Reste près de sa famille sans être forcément un chat de genoux",
+    "Choisit souvent une personne préférée",
+    "Adore grimper : prévoyez de la hauteur"
+   ],
+   "bon_a_savoir": "Peu bavard, il communique par petits pépiements et miaulements. Un arbre à chat solide avec des plateformes en hauteur lui plaira.",
+   "scores": {
+    "energie": 3,
+    "calin": 3,
+    "entretien": 2,
+    "voix": 2,
+    "enfants": 5,
+    "seul": 3,
+    "espace": 4
+   },
+   "sources": [
+    {
+     "titre": "TICA — Norwegian Forest (caractère, poids, entretien, santé)",
+     "url": "https://tica.org/breed/norwegian-forest/"
+    },
+    {
+     "titre": "TICA — Standard officiel de la race (PDF)",
+     "url": "https://tica.org/wp-content/uploads/2024/02/nf.pdf"
+    }
+   ]
+  }
+ ]
+}
