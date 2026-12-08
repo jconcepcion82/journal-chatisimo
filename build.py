@@ -461,7 +461,7 @@ if(location.hash)f(location.hash.slice(1));}})();</script>"""
 <h2>Liens et recommandations</h2><p>Certains articles recommandent des produits de la boutique <a href="{CFG['shop_url']}">Chatisimo</a>, que nous éditons, ou des produits vendus sur Amazon via des liens affiliés. En tant que Partenaire Amazon, nous réalisons un bénéfice sur les achats remplissant les conditions requises, sans surcoût pour vous. Ces liens n’influencent pas le contenu des conseils.</p></div>"""
     write("a-propos/index.html", page(1, "À propos et méthode | Le Journal Chatisimo", "Comment le Journal Chatisimo vérifie ses informations sur les chats.", body, "", "a-propos/"))
     body = f"""{tool_head('⚖️ Informations légales', 'Mentions légales', '')}
-<div class="prose"><p><strong>Éditeur :</strong> Chatisimo, nom commercial de Jorge Concepcion Rodriguez.</p>
+<div class="prose"><p><strong>Éditeur :</strong> Chatisimo, nom commercial de Concepcion Rodriguez Jorge.</p>
 <p><strong>Adresse :</strong> [à compléter]</p>
 <p><strong>Contact :</strong> [à compléter]</p>
 <p><strong>Numéro d’entreprise :</strong> en cours d’attribution.</p>
