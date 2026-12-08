@@ -115,19 +115,46 @@ def load_articles():
     arts.sort(key=lambda a: (a.get("published", False), a.get("date", "")), reverse=True)
     return arts
 
+def make_cover(slug, n, box):
+    """Recadre la photo principale autour du chat entier (cadre défini dans content/photos_choix.json)."""
+    from PIL import Image
+    src = ROOT / f"static/img/races/{slug}-{n}.jpg"
+    dest = ROOT / f"static/img/races/covers/{slug}.jpg"
+    key = ROOT / f".cache/covers/{slug}.txt"; key.parent.mkdir(parents=True, exist_ok=True)
+    sig = f"{n}:{box}"
+    if dest.exists() and key.exists() and key.read_text() == sig: return f"img/races/covers/{slug}.jpg"
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    im = Image.open(src).convert("RGB"); w, h = im.size
+    x0, y0, x1, y1 = box
+    im = im.crop((round(x0*w), round(y0*h), round(x1*w), round(y1*h)))
+    im.thumbnail((1100, 1100)); im.save(dest, quality=86, optimize=True, progressive=True)
+    key.write_text(sig)
+    return f"img/races/covers/{slug}.jpg"
+
 def load_races():
     data = json.loads(content_path("races.json").read_text(encoding="utf-8"))
     photos = json.loads((ROOT / "content/photos.json").read_text(encoding="utf-8"))
+    choix = json.loads((ROOT / "content/photos_choix.json").read_text(encoding="utf-8"))
     for r in data["races"]:
+        allp = photos.get(r["slug"], [])
+        ch = choix.get(r["slug"], {})
+        ordre = ch.get("ordre") or list(range(1, len(allp) + 1))
         lst = []
-        for i, (h, name, artist, lic) in enumerate(photos.get(r["slug"], [])):
-            local = ROOT / f"static/img/races/{r['slug']}-{i+1}.jpg"
+        for n in ordre:
+            h, name, artist, lic = allp[n - 1]
+            local = ROOT / f"static/img/races/{r['slug']}-{n}.jpg"
+            if not local.exists(): continue   # on ne publie que des photos vérifiées et cadrées
             q = quote(name)
-            src = f"img/races/{local.name}" if local.exists() else f"https://upload.wikimedia.org/wikipedia/commons/thumb/{h}/{q}/1280px-{q}"
-            lst.append({"src": src, "local": local.exists(), "artist": artist, "license": lic, "page": f"https://commons.wikimedia.org/wiki/File:{q}"})
-        lst = sorted(lst, key=lambda x: not x["local"])
-        r["photos"] = [x for x in lst if x["local"]] if PREVIEW else lst
+            lst.append({"n": n, "src": f"img/races/{local.name}", "local": True, "artist": artist, "license": lic, "page": f"https://commons.wikimedia.org/wiki/File:{q}"})
+        r["photos"] = lst
+        r["cover"] = make_cover(r["slug"], lst[0]["n"], ch.get("cadre", [0, 0, 1, 1])) if lst else ""
     return data
+
+def pic(depth, src, alt, cls="pic", lazy=True):
+    """Photo affichée en entier (jamais coupée), sur un fond flou de la même photo."""
+    u = img_url(depth, src)
+    return (f'<span class="{cls}" style="--bg:url(\'{u}\')"><img src="{u}" alt="{esc(alt)}"'
+            + (' loading="lazy"' if lazy else '') + '></span>')
 
 # ---------- Mise en page ----------
 def js_i18n():
@@ -172,7 +199,7 @@ def page(depth, title, desc, body, current="", canonical="", extra_js="", og_ima
 <body>
 {'<div class="progress" aria-hidden="true"></div>' if progress else ''}
 <a class="skip" href="#contenu">{_('Aller au contenu')}</a>
-<div class="topbar"><span>🧭 {_('Nouveau :')} <a href="{L('outils/quel-chat/')}">{_('le test « Quel chat est fait pour moi ? »')}</a> — {_('7 questions, 1 minute')}</span><nav class="langs" aria-label="{_('Langue')}">{langs}</nav></div>
+<div class="topbar"><span>🧭 {_('Nouveau :')} <a href="{L('outils/quel-chat/')}">{_('le test « Quel chat est fait pour moi ? »')}</a> <span class="tb-x">— {_('7 questions, 1 minute')}</span></span><nav class="langs" aria-label="{_('Langue')}">{langs}</nav></div>
 <header class="site-header"><div class="bar">
   <a class="logo" href="{L('')}"><span class="paw" aria-hidden="true">🐾</span>Chatisimo <em>{_('Journal')}</em></a>
   <nav class="nav" id="nav" aria-label="{_('Navigation principale')}">{navhtml}<a class="shop" href="{CFG['shop_url']}">{_('La boutique ↗')}</a></nav>
@@ -216,9 +243,8 @@ def card(depth, a):
   <h3>{esc(a['title'])}</h3><p>{esc(a['summary'])}</p></div></a>"""
 
 def race_card(depth, r):
-    ph = r["photos"][0]["src"] if r["photos"] else ""
-    pic = f'<img src="{img_url(depth, ph)}" alt="{esc(r["nom"])}" loading="lazy">' if ph else '<span class="noimg" aria-hidden="true">🐈</span>'
-    return f"""<a class="race-card" href="{link(depth, 'races/' + r['slug'] + '/')}">{pic}
+    p = pic(depth, r["cover"], r["nom"]) if r["cover"] else '<span class="pic"><span class="noimg" aria-hidden="true">🐈</span></span>'
+    return f"""<a class="race-card" href="{link(depth, 'races/' + r['slug'] + '/')}">{p}
   <span class="label"><strong>{esc(r['nom'])}</strong><small>{esc(r['accroche'])}</small></span></a>"""
 
 def sources_box(items, checked=""):
@@ -294,7 +320,7 @@ def build_lang(first=False):
 
     # ===== Accueil =====
     with_photo = [r for r in races if r["photos"]]
-    heroimgs = "".join(f'<img class="fade" src="{img_url(0, r["photos"][0]["src"])}" alt="{esc(r["nom"])}"{" loading=\"lazy\"" if i else ""}>' for i, r in enumerate(with_photo[:6]))
+    heroimgs = "".join(pic(0, r["cover"], r["nom"], "pic fade", lazy=bool(i)) for i, r in enumerate(with_photo[:6]))
     rubhtml = "".join(f'<a class="rubrique" href="{link(0,"journal/")}#{k}"><span class="ico" aria-hidden="true">{v["ico"]}</span>{esc(v["nom"])}</a>' for k, v in rubs.items())
     rubhtml += f'<a class="rubrique" href="{link(0,"races/")}"><span class="ico" aria-hidden="true">🐈</span>{_('Races de chats')}</a>'
     feat, rest = arts[0], arts[1:5]
@@ -374,7 +400,8 @@ if(location.hash)f(location.hash.slice(1));}})();</script>"""
 
     LBL = [(k, _(t)) for k, t in [("energie","Énergie"),("calin","Besoin de câlins"),("entretien","Entretien du pelage"),("voix","Bavardage"),("enfants","Avec les enfants"),("seul","Supporte la solitude")]]
     for r in races:
-        figs = "".join(f'<figure data-zoom="{r["slug"]}" data-caption="{esc(r["nom"])} — {_("photo")} {esc(p["artist"])}, {esc(_(p["license"]))}"><img src="{img_url(2,p["src"])}" alt="{esc(r["nom"])}, {_("photo")} {i+1}"{" loading=\"lazy\"" if i else ""}></figure>' for i, p in enumerate(r["photos"]))
+        if r["photos"] and r["cover"]: r["photos"][0] = {**r["photos"][0], "src": r["cover"]}
+        figs = "".join(f'<figure data-zoom="{r["slug"]}" data-caption="{esc(r["nom"])} — {_("photo")} {esc(p["artist"])}, {esc(_(p["license"]))}" style="--bg:url(\'{img_url(2,p["src"])}\')"><img src="{img_url(2,p["src"])}" alt="{esc(r["nom"])}, {_("photo")} {i+1}"{" loading=\"lazy\"" if i else ""}></figure>' for i, p in enumerate(r["photos"]))
         gallery = (f'<div class="gallery"><div class="track">{figs}</div><button class="icon-btn g-prev" type="button" aria-label="{_('Photo précédente')}">←</button><button class="icon-btn g-next" type="button" aria-label="{_('Photo suivante')}">→</button><div class="dots"></div><span class="zoom-hint">{_('🔍 Touchez pour agrandir')}</span></div>'
                    if figs else '<div class="gallery" style="aspect-ratio:4/3"><span class="noimg">🐈</span></div><p class="note">' + _('Photos en cours d’ajout.') + '</p>')
         cred = " · ".join(f'<a href="{p["page"]}" target="_blank" rel="noopener">{_("Photo")} {i+1}{" :" if LANG == "fr" else ":"} {esc(p["artist"])} ({esc(_(p["license"]))})</a>' for i, p in enumerate(r["photos"]))
@@ -408,7 +435,7 @@ if(location.hash)f(location.hash.slice(1));}})();</script>"""
 <section class="section" data-strip><div class="section-head"><h2>{_('Autres races')}</h2>
 <div class="strip-nav"><button class="icon-btn" type="button" data-dir="prev" aria-label="{_('Défiler vers la gauche')}">←</button><button class="icon-btn" type="button" data-dir="next" aria-label="{_('Défiler vers la droite')}">→</button></div></div>
 <div class="strip">{''.join(race_card(2,x) for x in others)}</div></section>"""
-        og = r["photos"][0]["src"] if r["photos"] else ""
+        og = r["cover"]
         write(f"races/{r['slug']}/index.html", page(2, _("{nom} : caractère, poids, entretien | Guide des races Chatisimo").format(nom=r['nom']),
               _("Tout savoir sur le {nom} : caractère, poids adulte, entretien du pelage et conseils, avec sources officielles.").format(nom=r['nom']), body, "races",
               f"races/{r['slug']}/", og_image=og if og.startswith("http") else (f"{CFG['base_url']}/{og}" if og else "")))
@@ -416,7 +443,7 @@ if(location.hash)f(location.hash.slice(1));}})();</script>"""
 
     race_data = [{"slug": r["slug"], "nom": r["nom"], "accroche": r["accroche"], "scores": r["scores"], "gabarit": r["gabarit"],
                   "poids_f": r["poids_f"], "poids_m": r["poids_m"], "esperance": r["esperance"], "pelage": r["pelage"], "entretien": r["entretien"],
-                  "url": link(2, "races/" + r["slug"] + "/"), "img": img_url(2, r["photos"][0]["src"]) if r["photos"] else ""} for r in races]
+                  "url": link(2, "races/" + r["slug"] + "/"), "img": img_url(2, r["cover"]) if r["cover"] else ""} for r in races]
 
     # ===== Outils : index =====
     body = f"""{tool_head(_('🧰 Outils'), _('Des outils <span class="hl">gratuits</span> pour votre chat'), _('Choisir une race, calculer son âge, vérifier une plante, décoder son langage, préparer son arrivée.'))}

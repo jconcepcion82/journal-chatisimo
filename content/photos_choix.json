@@ -1,0 +1,13 @@
+{
+ "_aide": "Sélection et cadrage des photos de races. ordre = numéros des photos affichées (1 = première de photos.json), la première est la photo principale. cadre = zone [gauche, haut, droite, bas] en fractions de la photo principale, qui contient le chat entier.",
+ "bengal":            {"ordre": [1, 2],       "cadre": [0.20, 0.24, 0.84, 0.84]},
+ "british-shorthair": {"ordre": [3, 4],       "cadre": [0.24, 0.20, 0.66, 0.82]},
+ "chartreux":         {"ordre": [3, 1],       "cadre": [0, 0, 1, 1]},
+ "maine-coon":        {"ordre": [3, 2, 1],    "cadre": [0, 0, 1, 1]},
+ "norvegien":         {"ordre": [1, 2, 3],    "cadre": [0.02, 0.21, 0.98, 0.86]},
+ "persan":            {"ordre": [1],          "cadre": [0, 0, 1, 1]},
+ "ragdoll":           {"ordre": [4, 3, 1, 2], "cadre": [0.04, 0.04, 0.95, 0.98]},
+ "sacre-de-birmanie": {"ordre": [1, 2, 4, 3], "cadre": [0.08, 0.04, 0.92, 1]},
+ "siamois":           {"ordre": [1],          "cadre": [0, 0, 1, 1]},
+ "sphynx":            {"ordre": [2, 1, 3],    "cadre": [0, 0, 1, 1]}
+}
