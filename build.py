@@ -462,7 +462,7 @@ if(location.hash)f(location.hash.slice(1));}})();</script>"""
     write("a-propos/index.html", page(1, "À propos et méthode | Le Journal Chatisimo", "Comment le Journal Chatisimo vérifie ses informations sur les chats.", body, "", "a-propos/"))
     body = f"""{tool_head('⚖️ Informations légales', 'Mentions légales', '')}
 <div class="prose"><p><strong>Éditeur :</strong> Chatisimo, nom commercial de Concepcion Rodriguez Jorge.</p>
-<p><strong>Adresse :</strong> [à compléter]</p>
+<p><strong>Adresse :</strong> Stationlei 3, 1800 Vilvoorde, Belgique.</p>
 <p><strong>Contact :</strong> [à compléter]</p>
 <p><strong>Numéro d’entreprise :</strong> en cours d’attribution.</p>
 <p><strong>Hébergement :</strong> OVH SAS, 2 rue Kellermann, 59100 Roubaix, France.</p>
