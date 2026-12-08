@@ -1,0 +1,713 @@
+{
+ "age": {
+  "source": {
+   "titre": "International Cat Care — How to tell your cat's age in human years",
+   "url": "https://icatcare.org/articles/how-to-tell-your-cats-age-in-human-years"
+  },
+  "mois": [
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    4,
+    6
+   ],
+   [
+    5,
+    8
+   ],
+   [
+    6,
+    10
+   ],
+   [
+    7,
+    12
+   ],
+   [
+    12,
+    15
+   ],
+   [
+    18,
+    21
+   ],
+   [
+    24,
+    24
+   ]
+  ],
+  "ans": [
+   [
+    2,
+    24
+   ],
+   [
+    3,
+    28
+   ],
+   [
+    4,
+    32
+   ],
+   [
+    5,
+    36
+   ],
+   [
+    6,
+    40
+   ],
+   [
+    7,
+    44
+   ],
+   [
+    8,
+    48
+   ],
+   [
+    9,
+    52
+   ],
+   [
+    10,
+    56
+   ],
+   [
+    11,
+    60
+   ],
+   [
+    12,
+    64
+   ],
+   [
+    13,
+    68
+   ],
+   [
+    14,
+    72
+   ],
+   [
+    15,
+    76
+   ],
+   [
+    16,
+    80
+   ],
+   [
+    17,
+    84
+   ],
+   [
+    18,
+    88
+   ],
+   [
+    19,
+    92
+   ],
+   [
+    20,
+    96
+   ],
+   [
+    21,
+    100
+   ],
+   [
+    22,
+    104
+   ],
+   [
+    23,
+    108
+   ],
+   [
+    24,
+    112
+   ],
+   [
+    25,
+    116
+   ]
+  ],
+  "stades": [
+   {
+    "de": 0,
+    "a": 6,
+    "nom": "Kitten",
+    "txt": "It grows fast and discovers the world: socialisation is essential to raise a confident adult."
+   },
+   {
+    "de": 7,
+    "a": 24,
+    "nom": "Junior",
+    "txt": "The equivalent of adolescence: it reaches adult size and develops its instincts."
+   },
+   {
+    "de": 25,
+    "a": 83,
+    "nom": "Adult",
+    "txt": "It is physically and behaviourally mature."
+   },
+   {
+    "de": 84,
+    "a": 131,
+    "nom": "Mature",
+    "txt": "The equivalent of a human aged roughly 45 to 55; often a little less active."
+   },
+   {
+    "de": 132,
+    "a": 179,
+    "nom": "Senior",
+    "txt": "Less active: a low-sided litter tray or a ramp to its favourite bed can help."
+   },
+   {
+    "de": 180,
+    "a": 400,
+    "nom": "Super senior",
+    "txt": "Watch for small changes in behaviour: they can signal that something is wrong."
+   }
+  ]
+ },
+ "plantes": {
+  "sources": [
+   {
+    "titre": "ASPCA — Toxic and non-toxic plants list for cats",
+    "url": "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list"
+   },
+   {
+    "titre": "ASPCA — Toxic flowers and plants: our experts explain",
+    "url": "https://www.aspca.org/news/do-you-know-which-flowers-and-plants-are-toxic-pets-our-experts-explain"
+   }
+  ],
+  "liste": [
+   {
+    "nom": "Lilies (Lilium) and daylilies (Hemerocallis)",
+    "alias": "Easter lily, tiger lily, Oriental lily, Stargazer",
+    "statut": "danger",
+    "note": "Deadly to cats according to the ASPCA: even a small amount of pollen can cause kidney failure. Keep them out of the house, including in bouquets."
+   },
+   {
+    "nom": "Calla lily (Zantedeschia)",
+    "alias": "arum lily",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Amaryllis",
+    "alias": "belladonna lily",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Tulip",
+    "alias": "tulip bulbs",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Daffodil / narcissus",
+    "alias": "daffodil, narcissus",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Hyacinth",
+    "alias": "garden hyacinth",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Azalea / rhododendron",
+    "alias": "azalea, rhododendron",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Cyclamen",
+    "alias": "",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Chrysanthemum",
+    "alias": "mum, daisy",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Poinsettia",
+    "alias": "Christmas star",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Oleander",
+    "alias": "rose laurel",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Sago palm (Cycas)",
+    "alias": "cycad, sago palm",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Aloe vera",
+    "alias": "aloe",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Pothos",
+    "alias": "devil’s ivy, epipremnum",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Philodendron",
+    "alias": "",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Monstera",
+    "alias": "Swiss cheese plant",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Dieffenbachia",
+    "alias": "dumb cane",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Peace lily (Spathiphyllum)",
+    "alias": "spathiphyllum",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Snake plant (Sansevieria)",
+    "alias": "mother-in-law’s tongue",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Dracaena",
+    "alias": "dragon tree, corn plant",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Weeping fig (Ficus benjamina)",
+    "alias": "ficus",
+    "statut": "toxique"
+   },
+   {
+    "nom": "English ivy (Hedera helix)",
+    "alias": "ivy",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Kalanchoe",
+    "alias": "",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Jade plant (Crassula)",
+    "alias": "crassula, money plant",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Asparagus fern",
+    "alias": "asparagus",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Begonia",
+    "alias": "",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Eucalyptus",
+    "alias": "",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Lavender",
+    "alias": "",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Mint",
+    "alias": "",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Parsley",
+    "alias": "",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Gardenia",
+    "alias": "Cape jasmine",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Tradescantia",
+    "alias": "wandering dude, inch plant",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Spider plant (Chlorophytum)",
+    "alias": "chlorophytum",
+    "statut": "ok"
+   },
+   {
+    "nom": "Boston fern",
+    "alias": "nephrolepis",
+    "statut": "ok"
+   },
+   {
+    "nom": "Moth orchid (Phalaenopsis)",
+    "alias": "orchid",
+    "statut": "ok"
+   },
+   {
+    "nom": "Calathea / maranta",
+    "alias": "prayer plant",
+    "statut": "ok"
+   },
+   {
+    "nom": "Areca palm",
+    "alias": "golden cane palm, dypsis",
+    "statut": "ok"
+   },
+   {
+    "nom": "Parlour palm (Chamaedorea)",
+    "alias": "chamaedorea, bamboo palm",
+    "statut": "ok"
+   },
+   {
+    "nom": "Pachira",
+    "alias": "money tree",
+    "statut": "ok"
+   },
+   {
+    "nom": "Peperomia",
+    "alias": "",
+    "statut": "ok"
+   },
+   {
+    "nom": "Haworthia",
+    "alias": "zebra plant",
+    "statut": "ok"
+   },
+   {
+    "nom": "Christmas cactus (Schlumbergera)",
+    "alias": "Easter cactus",
+    "statut": "ok"
+   },
+   {
+    "nom": "African violet (Saintpaulia)",
+    "alias": "saintpaulia",
+    "statut": "ok"
+   },
+   {
+    "nom": "Ponytail palm (Beaucarnea)",
+    "alias": "beaucarnea, elephant’s foot",
+    "statut": "ok"
+   },
+   {
+    "nom": "Hoya",
+    "alias": "wax plant",
+    "statut": "ok"
+   },
+   {
+    "nom": "Pilea",
+    "alias": "Chinese money plant",
+    "statut": "ok"
+   },
+   {
+    "nom": "Rose",
+    "alias": "rose bush",
+    "statut": "ok"
+   },
+   {
+    "nom": "Sunflower",
+    "alias": "",
+    "statut": "ok"
+   },
+   {
+    "nom": "Gerbera",
+    "alias": "Transvaal daisy",
+    "statut": "ok"
+   },
+   {
+    "nom": "Hibiscus",
+    "alias": "",
+    "statut": "ok"
+   },
+   {
+    "nom": "Basil",
+    "alias": "",
+    "statut": "ok"
+   },
+   {
+    "nom": "Rosemary",
+    "alias": "",
+    "statut": "ok"
+   },
+   {
+    "nom": "Thyme",
+    "alias": "",
+    "statut": "ok"
+   }
+  ]
+ },
+ "langage": {
+  "sources": [
+   {
+    "titre": "Cats Protection — Understanding cat body language",
+    "url": "https://www.cats.org.uk/help-and-advice/cat-body-language"
+   },
+   {
+    "titre": "RSPCA — “What is my cat telling me?”",
+    "url": "https://nextgen.rspca.org.uk/animal-care/cat-body-language"
+   },
+   {
+    "titre": "University of Edinburgh (vet school) — Feline body language (PDF)",
+    "url": "https://vet.ed.ac.uk/sites/default/files/2024-09/Feline%20body%20language.pdf"
+   },
+   {
+    "titre": "Petplan × Nicky Trevorrow (Cats Protection) — Understanding cat body language",
+    "url": "https://www.petplan.co.uk/pet-information/cat/advice/understanding-cat-language/"
+   }
+  ],
+  "signaux": [
+   {
+    "zone": "Tail",
+    "ico": "〰️",
+    "signe": "Tail up, tip slightly curved",
+    "sens": "A warm greeting: it’s happy to see you.",
+    "humeur": "content"
+   },
+   {
+    "zone": "Eyes",
+    "ico": "😌",
+    "signe": "Slow blink",
+    "sens": "A sign of a relaxed, trusting cat. Reply with a slow blink while gently turning your head away.",
+    "humeur": "content"
+   },
+   {
+    "zone": "Body",
+    "ico": "🫧",
+    "signe": "Relaxed body, smooth coat, calm breathing",
+    "sens": "It feels good and safe.",
+    "humeur": "content"
+   },
+   {
+    "zone": "Ears",
+    "ico": "👂",
+    "signe": "Ears up and facing forward",
+    "sens": "Curiosity: something has caught its attention.",
+    "humeur": "curieux"
+   },
+   {
+    "zone": "Voice",
+    "ico": "🎵",
+    "signe": "Purring",
+    "sens": "Often a sign of contentment… but a cat can also purr when it is in pain or stressed. Look at the rest of its body.",
+    "humeur": "attention"
+   },
+   {
+    "zone": "Body",
+    "ico": "🐾",
+    "signe": "Crouched, hindquarters wiggling side to side",
+    "sens": "It’s getting ready to pounce: time for play or hunting.",
+    "humeur": "joueur"
+   },
+   {
+    "zone": "Body",
+    "ico": "🙃",
+    "signe": "Lying on its back",
+    "sens": "Not always an invitation for a belly rub: the position can be defensive, with claws and bites to follow.",
+    "humeur": "attention"
+   },
+   {
+    "zone": "Body",
+    "ico": "😟",
+    "signe": "Tense and hunched, head low, tail tucked in",
+    "sens": "It’s worried. Let it retreat to its hiding place without forcing it.",
+    "humeur": "inquiet"
+   },
+   {
+    "zone": "Ears",
+    "ico": "✈️",
+    "signe": "Ears flattened back",
+    "sens": "Fear or irritation: give it space.",
+    "humeur": "inquiet"
+   },
+   {
+    "zone": "Eyes",
+    "ico": "⚫",
+    "signe": "Very dilated pupils",
+    "sens": "Often a sign of fear or strong excitement, depending on the context.",
+    "humeur": "inquiet"
+   },
+   {
+    "zone": "Gaze",
+    "ico": "👀",
+    "signe": "Fixed, direct stare",
+    "sens": "Between cats, staring can be seen as a challenge. Use an indirect gaze and slow blinks instead.",
+    "humeur": "attention"
+   },
+   {
+    "zone": "Voice",
+    "ico": "🤫",
+    "signe": "Hissing “pss-pss” sounds",
+    "sens": "To a cat they sound like a hiss. Talk to it in a soft, calm voice instead.",
+    "humeur": "attention"
+   }
+  ]
+ },
+ "adoption": {
+  "sources": [
+   {
+    "titre": "Cats Protection — Bringing a new kitten home: the essentials",
+    "url": "https://www.cats.org.uk/help-and-advice/getting-a-cat/bringing-a-new-kitten-home"
+   },
+   {
+    "titre": "Cats Protection — Preparing your home for a cat",
+    "url": "https://www.cats.org.uk/help-and-advice/getting-a-cat/preparing-for-a-cat"
+   },
+   {
+    "titre": "Vlaanderen.be — Compulsory neutering of cats (in Dutch)",
+    "url": "https://www.vlaanderen.be/verplichte-castratie-sterilisatie-van-katten"
+   },
+   {
+    "titre": "Vlaanderen.be — Identification and registration of cats (in Dutch)",
+    "url": "https://www.vlaanderen.be/natuur-milieu-en-klimaat/dieren/huisdieren-en-landbouwhuisdieren/identificatie-en-registratie-van-katten"
+   },
+   {
+    "titre": "Brussels Environment — Neutering and identifying your cat (in French)",
+    "url": "https://environnement.brussels/citoyen/lenvironnement-bruxelles/veiller-au-bien-etre-animal/sterilisez-et-identifiez-votre-chat-pour-son-bien-etre-et-sa-securite"
+   },
+   {
+    "titre": "Wallonia — Identifying and registering your dog or cat (in French)",
+    "url": "https://wallonie.be/fr/demarches/identifier-ou-enregistrer-son-chien-ou-son-chat"
+   }
+  ],
+  "groupes": [
+   {
+    "titre": "Supplies",
+    "ico": "🛒",
+    "items": [
+     "Separate bowls for water and food",
+     "A litter tray and suitable litter",
+     "A sturdy scratching post",
+     "Safe high-up spots",
+     "A bed and a hiding place",
+     "Grooming tools",
+     "A sturdy, well-ventilated carrier",
+     "Robust toys, with no small parts or dangling strings"
+    ]
+   },
+   {
+    "titre": "Making your home safe",
+    "ico": "🏠",
+    "items": [
+     "Keep windows and outside doors closed",
+     "Never let a kitten onto the balcony",
+     "Block gaps behind furniture and appliances",
+     "Keep the washing machine, dryer and cupboards closed",
+     "Tidy away or protect cables and wires",
+     "Remove toxic plants (no lilies in the house)",
+     "Lock away medicines and cleaning products",
+     "Keep hot drinks out of reach",
+     "Keep the toilet lid down"
+    ]
+   },
+   {
+    "titre": "Health and formalities in Belgium",
+    "ico": "🩺",
+    "items": [
+     "Book a check-up with the vet",
+     "Vaccinations, worming and flea treatment up to date",
+     "Microchip and registration in CatID (compulsory in Belgium)",
+     "Neutering: compulsory in Flanders, Brussels and Wallonia (deadlines vary by region)"
+    ]
+   },
+   {
+    "titre": "The first days",
+    "ico": "💛",
+    "items": [
+     "Swap a blanket carrying the kitten’s scent before it arrives",
+     "Set up a quiet room for it to start with",
+     "Avoid lots of visitors at first",
+     "Keep it indoors for the first few weeks"
+    ]
+   }
+  ]
+ },
+ "faq": [
+  {
+   "q": "Is one cat year seven human years?",
+   "r": "No. According to International Cat Care, a one-year-old cat is equivalent to a human of about 15, a two-year-old cat to 24, then you add about 4 years for each year. Try our age calculator.",
+   "lien": "outils/age-du-chat/",
+   "src": "https://icatcare.org/articles/how-to-tell-your-cats-age-in-human-years"
+  },
+  {
+   "q": "Are lilies really dangerous for cats?",
+   "r": "Yes. The ASPCA states that lilies (Lilium) and daylilies can be fatal to cats; even a little pollen can cause kidney failure. If there is any contact, call your vet immediately.",
+   "lien": "outils/plantes-toxiques/",
+   "src": "https://www.aspca.org/news/do-you-know-which-flowers-and-plants-are-toxic-pets-our-experts-explain"
+  },
+  {
+   "q": "Why does my cat slow-blink at me?",
+   "r": "It’s a sign of relaxation and trust. You can reply with a slow blink while gently turning your head away.",
+   "lien": "outils/langage-du-chat/",
+   "src": "https://www.cats.org.uk/help-and-advice/cat-body-language"
+  },
+  {
+   "q": "Is a purring cat always happy?",
+   "r": "Not always. Purring often goes with contentment, but a cat can also purr when it is in pain or stressed. Look at the rest of its body.",
+   "lien": "outils/langage-du-chat/",
+   "src": "https://nextgen.rspca.org.uk/animal-care/cat-body-language"
+  },
+  {
+   "q": "How many litter trays do you need with several cats?",
+   "r": "The usual guide is one tray per cat, plus one, placed in different parts of the home.",
+   "lien": "journal/placer-litiere-chat-petit-appartement/",
+   "src": "https://www.cats.org.uk/help-and-advice/cat-behaviour/toileting"
+  },
+  {
+   "q": "Where should the water bowl go?",
+   "r": "Somewhere quiet, away from the litter tray and, if possible, from the food. With several cats, provide several water points.",
+   "lien": "journal/bol-ou-fontaine-eau-chat/",
+   "src": "https://icatcare.org/resources/cat-carer-guide-encouraging-your-cat-to-drink.pdf"
+  },
+  {
+   "q": "Is microchipping compulsory in Belgium?",
+   "r": "Yes: in Belgium, cats must be microchipped and registered in CatID. In Flanders and Brussels, registration must happen before 12 weeks. Neutering is also compulsory in all three regions (in Brussels, before 6 months). Check the exact rules for your region.",
+   "lien": "outils/checklist-adoption/",
+   "src": "https://environnement.brussels/citoyen/lenvironnement-bruxelles/veiller-au-bien-etre-animal/sterilisez-et-identifiez-votre-chat-pour-son-bien-etre-et-sa-securite"
+  },
+  {
+   "q": "Is the Sphynx an allergy-free cat?",
+   "r": "No. According to TICA, the Sphynx is not hypoallergenic: some people with allergies react less, others still react. Spending time with the cat before adopting is essential.",
+   "lien": "races/sphynx/",
+   "src": "https://tica.org/breed/sphynx/"
+  },
+  {
+   "q": "Which breed is best for a flat?",
+   "r": "It depends on your lifestyle: how often you’re home, how much play you want, time for brushing. Our quiz compares your answers with the official breed profiles.",
+   "lien": "outils/quel-chat/",
+   "src": ""
+  },
+  {
+   "q": "Should a new cat be kept indoors at first?",
+   "r": "Yes, for a few weeks: it gets used to its new home and leaves its scent there, which helps it find its way back once it goes outside.",
+   "lien": "outils/checklist-adoption/",
+   "src": "https://www.cats.org.uk/cats-blog/9-things-to-know-before-getting-your-first-cat"
+  }
+ ]
+}

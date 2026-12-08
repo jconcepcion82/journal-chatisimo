@@ -1,0 +1,713 @@
+{
+ "age": {
+  "source": {
+   "titre": "International Cat Care — How to tell your cat's age in human years (Engels)",
+   "url": "https://icatcare.org/articles/how-to-tell-your-cats-age-in-human-years"
+  },
+  "mois": [
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    4,
+    6
+   ],
+   [
+    5,
+    8
+   ],
+   [
+    6,
+    10
+   ],
+   [
+    7,
+    12
+   ],
+   [
+    12,
+    15
+   ],
+   [
+    18,
+    21
+   ],
+   [
+    24,
+    24
+   ]
+  ],
+  "ans": [
+   [
+    2,
+    24
+   ],
+   [
+    3,
+    28
+   ],
+   [
+    4,
+    32
+   ],
+   [
+    5,
+    36
+   ],
+   [
+    6,
+    40
+   ],
+   [
+    7,
+    44
+   ],
+   [
+    8,
+    48
+   ],
+   [
+    9,
+    52
+   ],
+   [
+    10,
+    56
+   ],
+   [
+    11,
+    60
+   ],
+   [
+    12,
+    64
+   ],
+   [
+    13,
+    68
+   ],
+   [
+    14,
+    72
+   ],
+   [
+    15,
+    76
+   ],
+   [
+    16,
+    80
+   ],
+   [
+    17,
+    84
+   ],
+   [
+    18,
+    88
+   ],
+   [
+    19,
+    92
+   ],
+   [
+    20,
+    96
+   ],
+   [
+    21,
+    100
+   ],
+   [
+    22,
+    104
+   ],
+   [
+    23,
+    108
+   ],
+   [
+    24,
+    112
+   ],
+   [
+    25,
+    116
+   ]
+  ],
+  "stades": [
+   {
+    "de": 0,
+    "a": 6,
+    "nom": "Kitten",
+    "txt": "Hij groeit snel en ontdekt de wereld: socialisatie is essentieel om er een zelfverzekerde volwassen kat van te maken."
+   },
+   {
+    "de": 7,
+    "a": 24,
+    "nom": "Junior",
+    "txt": "Het equivalent van de puberteit: hij bereikt zijn volwassen grootte en ontwikkelt zijn instincten."
+   },
+   {
+    "de": 25,
+    "a": 83,
+    "nom": "Volwassen",
+    "txt": "Hij is lichamelijk en in zijn gedrag volwassen."
+   },
+   {
+    "de": 84,
+    "a": 131,
+    "nom": "Rijp",
+    "txt": "Het equivalent van een mens van ongeveer 45 tot 55 jaar; vaak iets minder actief."
+   },
+   {
+    "de": 132,
+    "a": 179,
+    "nom": "Senior",
+    "txt": "Minder actief: een kattenbak met een lage rand of een loopplank naar zijn favoriete slaapplek kan helpen."
+   },
+   {
+    "de": 180,
+    "a": 400,
+    "nom": "Supersenior",
+    "txt": "Let op kleine gedragsveranderingen: ze kunnen erop wijzen dat er iets mis is."
+   }
+  ]
+ },
+ "plantes": {
+  "sources": [
+   {
+    "titre": "ASPCA — Lijst van giftige en niet-giftige planten voor katten (Engels)",
+    "url": "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list"
+   },
+   {
+    "titre": "ASPCA — Giftige bloemen en planten: het advies van experts (Engels)",
+    "url": "https://www.aspca.org/news/do-you-know-which-flowers-and-plants-are-toxic-pets-our-experts-explain"
+   }
+  ],
+  "liste": [
+   {
+    "nom": "Lelie (Lilium) en daglelie (Hemerocallis)",
+    "alias": "paaslelie, tijgerlelie, oriëntaalse lelie, Stargazer",
+    "statut": "danger",
+    "note": "Dodelijk voor katten volgens de ASPCA: zelfs een kleine hoeveelheid stuifmeel kan nierfalen veroorzaken. Verban ze uit huis, ook in boeketten."
+   },
+   {
+    "nom": "Aronskelk / calla (Zantedeschia)",
+    "alias": "calla, aronskelk",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Amaryllis",
+    "alias": "ridderster",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Tulp",
+    "alias": "tulpenbollen",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Narcis",
+    "alias": "narcis, paasbloem",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Hyacint",
+    "alias": "tuinhyacint",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Azalea / rododendron",
+    "alias": "azalea, rododendron",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Cyclaam",
+    "alias": "cyclamen",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Chrysant",
+    "alias": "chrysanthemum",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Kerstster",
+    "alias": "poinsettia",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Oleander",
+    "alias": "laurierroos",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Palmvaren (Cycas)",
+    "alias": "sagopalm, cycas",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Aloë vera",
+    "alias": "aloë",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Pothos",
+    "alias": "epipremnum, drakenklimop",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Philodendron",
+    "alias": "",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Monstera",
+    "alias": "gatenplant",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Dieffenbachia",
+    "alias": "",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Lepelplant (Spathiphyllum)",
+    "alias": "spathiphyllum, vredeslelie",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Vrouwentong (Sansevieria)",
+    "alias": "sansevieria, slangenplant",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Drakenbloedboom (Dracaena)",
+    "alias": "dracaena",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Treurvijg (Ficus benjamina)",
+    "alias": "ficus",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Klimop (Hedera helix)",
+    "alias": "hedera",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Kalanchoë",
+    "alias": "",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Jadeplant (Crassula)",
+    "alias": "crassula, geldboom",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Asparagusvaren",
+    "alias": "asparagus",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Begonia",
+    "alias": "",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Eucalyptus",
+    "alias": "",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Lavendel",
+    "alias": "",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Munt",
+    "alias": "",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Peterselie",
+    "alias": "",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Gardenia",
+    "alias": "kaapse jasmijn",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Tradescantia",
+    "alias": "vaderplant",
+    "statut": "toxique"
+   },
+   {
+    "nom": "Graslelie (Chlorophytum)",
+    "alias": "chlorophytum, groene graslelie",
+    "statut": "ok"
+   },
+   {
+    "nom": "Bostonvaren",
+    "alias": "nephrolepis",
+    "statut": "ok"
+   },
+   {
+    "nom": "Vlinderorchidee (Phalaenopsis)",
+    "alias": "orchidee",
+    "statut": "ok"
+   },
+   {
+    "nom": "Calathea / maranta",
+    "alias": "pauwenplant, gebedsplant",
+    "statut": "ok"
+   },
+   {
+    "nom": "Goudpalm (Areca)",
+    "alias": "dypsis, areca",
+    "statut": "ok"
+   },
+   {
+    "nom": "Dwergpalm (Chamaedorea)",
+    "alias": "chamaedorea, bamboepalm",
+    "statut": "ok"
+   },
+   {
+    "nom": "Pachira",
+    "alias": "geldboom, money tree",
+    "statut": "ok"
+   },
+   {
+    "nom": "Peperomia",
+    "alias": "",
+    "statut": "ok"
+   },
+   {
+    "nom": "Haworthia",
+    "alias": "zebracactus",
+    "statut": "ok"
+   },
+   {
+    "nom": "Kerstcactus (Schlumbergera)",
+    "alias": "lijstcactus, paascactus",
+    "statut": "ok"
+   },
+   {
+    "nom": "Kaaps viooltje (Saintpaulia)",
+    "alias": "saintpaulia",
+    "statut": "ok"
+   },
+   {
+    "nom": "Olifantenpoot (Beaucarnea)",
+    "alias": "beaucarnea, ponytail",
+    "statut": "ok"
+   },
+   {
+    "nom": "Hoya",
+    "alias": "wasbloem",
+    "statut": "ok"
+   },
+   {
+    "nom": "Pilea",
+    "alias": "pannenkoekenplant",
+    "statut": "ok"
+   },
+   {
+    "nom": "Roos",
+    "alias": "rozenstruik",
+    "statut": "ok"
+   },
+   {
+    "nom": "Zonnebloem",
+    "alias": "",
+    "statut": "ok"
+   },
+   {
+    "nom": "Gerbera",
+    "alias": "",
+    "statut": "ok"
+   },
+   {
+    "nom": "Hibiscus",
+    "alias": "",
+    "statut": "ok"
+   },
+   {
+    "nom": "Basilicum",
+    "alias": "",
+    "statut": "ok"
+   },
+   {
+    "nom": "Rozemarijn",
+    "alias": "",
+    "statut": "ok"
+   },
+   {
+    "nom": "Tijm",
+    "alias": "",
+    "statut": "ok"
+   }
+  ]
+ },
+ "langage": {
+  "sources": [
+   {
+    "titre": "Cats Protection — De lichaamstaal van katten begrijpen (Engels)",
+    "url": "https://www.cats.org.uk/help-and-advice/cat-body-language"
+   },
+   {
+    "titre": "RSPCA — ‘Wat vertelt mijn kat me?’ (Engels)",
+    "url": "https://nextgen.rspca.org.uk/animal-care/cat-body-language"
+   },
+   {
+    "titre": "Universiteit van Edinburgh (diergeneeskunde) — Feline body language (pdf, Engels)",
+    "url": "https://vet.ed.ac.uk/sites/default/files/2024-09/Feline%20body%20language.pdf"
+   },
+   {
+    "titre": "Petplan × Nicky Trevorrow (Cats Protection) — Understanding cat body language (Engels)",
+    "url": "https://www.petplan.co.uk/pet-information/cat/advice/understanding-cat-language/"
+   }
+  ],
+  "signaux": [
+   {
+    "zone": "Staart",
+    "ico": "〰️",
+    "signe": "Staart rechtop, puntje licht gekruld",
+    "sens": "Een hartelijke begroeting: hij is blij je te zien.",
+    "humeur": "content"
+   },
+   {
+    "zone": "Ogen",
+    "ico": "😌",
+    "signe": "Traag met de ogen knipperen",
+    "sens": "Teken van een ontspannen kat die je vertrouwt. Antwoord met een trage knipper en draai je hoofd zachtjes weg.",
+    "humeur": "content"
+   },
+   {
+    "zone": "Lichaam",
+    "ico": "🫧",
+    "signe": "Soepel lichaam, gladde vacht, rustige ademhaling",
+    "sens": "Hij voelt zich goed en veilig.",
+    "humeur": "content"
+   },
+   {
+    "zone": "Oren",
+    "ico": "👂",
+    "signe": "Oren rechtop en naar voren",
+    "sens": "Nieuwsgierigheid: iets heeft zijn aandacht getrokken.",
+    "humeur": "curieux"
+   },
+   {
+    "zone": "Stem",
+    "ico": "🎵",
+    "signe": "Spinnen",
+    "sens": "Vaak een teken van welzijn… maar een kat kan ook spinnen als hij pijn heeft of gestrest is. Kijk naar de rest van het lichaam.",
+    "humeur": "attention"
+   },
+   {
+    "zone": "Lichaam",
+    "ico": "🐾",
+    "signe": "Gehurkt, achterwerk dat heen en weer wiebelt",
+    "sens": "Hij maakt zich klaar om te springen: tijd voor spel of jacht.",
+    "humeur": "joueur"
+   },
+   {
+    "zone": "Lichaam",
+    "ico": "🙃",
+    "signe": "Op de rug liggen",
+    "sens": "Dat is niet altijd een uitnodiging om over zijn buik te aaien: de houding kan defensief zijn, met krabben en bijten als gevolg.",
+    "humeur": "attention"
+   },
+   {
+    "zone": "Lichaam",
+    "ico": "😟",
+    "signe": "Gespannen en ineengedoken, kop laag, staart tegen het lichaam",
+    "sens": "Hij is ongerust. Laat hem naar zijn schuilplaats gaan zonder te forceren.",
+    "humeur": "inquiet"
+   },
+   {
+    "zone": "Oren",
+    "ico": "✈️",
+    "signe": "Oren plat naar achteren",
+    "sens": "Angst of ergernis: geef hem ruimte.",
+    "humeur": "inquiet"
+   },
+   {
+    "zone": "Ogen",
+    "ico": "⚫",
+    "signe": "Heel grote pupillen",
+    "sens": "Vaak een teken van angst of grote opwinding, afhankelijk van de situatie.",
+    "humeur": "inquiet"
+   },
+   {
+    "zone": "Blik",
+    "ico": "👀",
+    "signe": "Strakke, directe blik",
+    "sens": "Tussen katten kan staren als uitdaging overkomen. Kijk liever indirect en knipper traag.",
+    "humeur": "attention"
+   },
+   {
+    "zone": "Stem",
+    "ico": "🤫",
+    "signe": "Sissende ‘pss-pss’-geluiden",
+    "sens": "Voor een kat lijken ze op blazen. Praat liever met een zachte, rustige stem.",
+    "humeur": "attention"
+   }
+  ]
+ },
+ "adoption": {
+  "sources": [
+   {
+    "titre": "Cats Protection — Een kitten verwelkomen: de basislijst (Engels)",
+    "url": "https://www.cats.org.uk/help-and-advice/getting-a-cat/bringing-a-new-kitten-home"
+   },
+   {
+    "titre": "Cats Protection — Je huis klaarmaken voor een kat (Engels)",
+    "url": "https://www.cats.org.uk/help-and-advice/getting-a-cat/preparing-for-a-cat"
+   },
+   {
+    "titre": "Vlaanderen.be — Verplichte sterilisatie van katten",
+    "url": "https://www.vlaanderen.be/verplichte-castratie-sterilisatie-van-katten"
+   },
+   {
+    "titre": "Vlaanderen.be — Identificatie en registratie van katten",
+    "url": "https://www.vlaanderen.be/natuur-milieu-en-klimaat/dieren/huisdieren-en-landbouwhuisdieren/identificatie-en-registratie-van-katten"
+   },
+   {
+    "titre": "Leefmilieu Brussel — Je kat steriliseren en identificeren (Franstalige pagina)",
+    "url": "https://environnement.brussels/citoyen/lenvironnement-bruxelles/veiller-au-bien-etre-animal/sterilisez-et-identifiez-votre-chat-pour-son-bien-etre-et-sa-securite"
+   },
+   {
+    "titre": "Wallonië — Je hond of kat identificeren en registreren (Franstalige pagina)",
+    "url": "https://wallonie.be/fr/demarches/identifier-ou-enregistrer-son-chien-ou-son-chat"
+   }
+  ],
+  "groupes": [
+   {
+    "titre": "Het materiaal",
+    "ico": "🛒",
+    "items": [
+     "Aparte bakjes voor water en voer",
+     "Een kattenbak en geschikte kattenbakvulling",
+     "Een stevige krabpaal of krabplank",
+     "Veilige plekjes in de hoogte",
+     "Een mand en een schuilplaats",
+     "Verzorgingsmateriaal (kam, borstel)",
+     "Een stevige, goed verluchte transportmand",
+     "Stevig speelgoed, zonder kleine onderdelen of loshangende draadjes"
+    ]
+   },
+   {
+    "titre": "Een veilig huis",
+    "ico": "🏠",
+    "items": [
+     "Ramen en deuren naar buiten dicht",
+     "Nooit toegang tot het balkon voor een kitten",
+     "Ruimtes achter meubels en huishoudtoestellen afsluiten",
+     "Wasmachine, droogkast en kasten dichthouden",
+     "Kabels en snoeren opbergen of beschermen",
+     "Giftige planten weghalen (geen lelies in huis)",
+     "Medicijnen en schoonmaakproducten achter slot",
+     "Warme dranken buiten bereik houden",
+     "Het deksel van het toilet dichtdoen"
+    ]
+   },
+   {
+    "titre": "Gezondheid en formaliteiten in België",
+    "ico": "🩺",
+    "items": [
+     "Een afspraak maken bij de dierenarts voor een check-up",
+     "Vaccins, ontworming en vlooienbehandeling in orde",
+     "Chip en registratie in CatID (verplicht in België)",
+     "Sterilisatie: verplicht in Vlaanderen, Brussel en Wallonië (de termijnen verschillen per gewest)"
+    ]
+   },
+   {
+    "titre": "De eerste dagen",
+    "ico": "💛",
+    "items": [
+     "Vóór de komst een dekentje met de geur van de kitten uitwisselen",
+     "Begin met een rustige kamer voor hem",
+     "In het begin niet te veel bezoek",
+     "Hem de eerste weken binnen houden"
+    ]
+   }
+  ]
+ },
+ "faq": [
+  {
+   "q": "Is één kattenjaar zeven mensenjaren?",
+   "r": "Nee. Volgens International Cat Care komt een kat van één jaar overeen met een mens van ongeveer 15, een kat van 2 jaar met 24 jaar, en daarna tel je ongeveer 4 jaar per jaar bij. Probeer onze leeftijdscalculator.",
+   "lien": "outils/age-du-chat/",
+   "src": "https://icatcare.org/articles/how-to-tell-your-cats-age-in-human-years"
+  },
+  {
+   "q": "Zijn lelies echt gevaarlijk voor katten?",
+   "r": "Ja. Volgens de ASPCA kunnen lelies (Lilium) en daglelies dodelijk zijn voor katten; zelfs een beetje stuifmeel kan nierfalen veroorzaken. Bij contact: bel meteen je dierenarts.",
+   "lien": "outils/plantes-toxiques/",
+   "src": "https://www.aspca.org/news/do-you-know-which-flowers-and-plants-are-toxic-pets-our-experts-explain"
+  },
+  {
+   "q": "Waarom knippert mijn kat traag met zijn ogen naar mij?",
+   "r": "Dat is een teken van ontspanning en vertrouwen. Je kunt antwoorden met een trage knipper terwijl je je hoofd zachtjes wegdraait.",
+   "lien": "outils/langage-du-chat/",
+   "src": "https://www.cats.org.uk/help-and-advice/cat-body-language"
+  },
+  {
+   "q": "Is een spinnende kat altijd tevreden?",
+   "r": "Niet altijd. Spinnen gaat vaak samen met welzijn, maar een kat kan ook spinnen als hij pijn heeft of gestrest is. Kijk naar de rest van zijn lichaam.",
+   "lien": "outils/langage-du-chat/",
+   "src": "https://nextgen.rspca.org.uk/animal-care/cat-body-language"
+  },
+  {
+   "q": "Hoeveel kattenbakken heb je nodig met meerdere katten?",
+   "r": "De gangbare richtlijn is één bak per kat, plus één, op verschillende plaatsen in huis.",
+   "lien": "journal/placer-litiere-chat-petit-appartement/",
+   "src": "https://www.cats.org.uk/help-and-advice/cat-behaviour/toileting"
+  },
+  {
+   "q": "Waar zet je het drinkbakje?",
+   "r": "Op een rustige plek, uit de buurt van de kattenbak en, als het kan, van het voer. Met meerdere katten zorg je voor meerdere drinkplekken.",
+   "lien": "journal/bol-ou-fontaine-eau-chat/",
+   "src": "https://icatcare.org/resources/cat-carer-guide-encouraging-your-cat-to-drink.pdf"
+  },
+  {
+   "q": "Is een chip verplicht in België?",
+   "r": "Ja: in België moeten katten gechipt en geregistreerd zijn in CatID. In Vlaanderen en in Brussel gebeurt de registratie vóór 12 weken. Sterilisatie is ook verplicht in de drie gewesten (in Brussel vóór 6 maanden). Controleer de precieze regels van je gewest.",
+   "lien": "outils/checklist-adoption/",
+   "src": "https://environnement.brussels/citoyen/lenvironnement-bruxelles/veiller-au-bien-etre-animal/sterilisez-et-identifiez-votre-chat-pour-son-bien-etre-et-sa-securite"
+  },
+  {
+   "q": "Is de Sphynx een kat zonder allergie?",
+   "r": "Nee. Volgens TICA is de Sphynx niet hypoallergeen: sommige mensen met een allergie reageren minder, anderen reageren toch. Een test ter plaatse vóór de adoptie is onmisbaar.",
+   "lien": "races/sphynx/",
+   "src": "https://tica.org/breed/sphynx/"
+  },
+  {
+   "q": "Welk ras kies je voor een appartement?",
+   "r": "Dat hangt af van je levensritme: hoe vaak je thuis bent, zin in spelen, tijd om te borstelen. Onze test vergelijkt je antwoorden met de officiële rasprofielen.",
+   "lien": "outils/quel-chat/",
+   "src": ""
+  },
+  {
+   "q": "Moet je een nieuwe kat in het begin binnen houden?",
+   "r": "Ja, een paar weken: zo went hij aan zijn nieuwe huis en laat hij er zijn geur achter, wat hem helpt de weg terug te vinden als hij later naar buiten gaat.",
+   "lien": "outils/checklist-adoption/",
+   "src": "https://www.cats.org.uk/cats-blog/9-things-to-know-before-getting-your-first-cat"
+  }
+ ]
+}

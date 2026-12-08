@@ -1,6 +1,7 @@
 // Générateur de prénoms pour chat
 (function () {
-  var N = {
+  var I = window.I18N || {};
+  var N = I.names || {
     doux:     { f: ['Câline','Plume','Douce','Mimi','Perle','Lila','Nina','Iris','Bulle','Lou','Rose','Fleur'],
                 m: ['Câlin','Pompon','Doudou','Milo','Nino','Loulou','Tendre','Plume','Coton','Tino','Filou','Mimo'] },
     chic:     { f: ['Duchesse','Céleste','Victoria','Joséphine','Margot','Éléonore','Diva','Bianca','Capucine','Héloïse','Ophélie','Agathe'],
@@ -14,7 +15,7 @@
     mythe:    { f: ['Athéna','Freya','Isis','Bastet','Héra','Artémis','Gaïa','Pandore','Médée','Calypso','Électre','Séléné'],
                 m: ['Zeus','Odin','Thor','Apollon','Hermès','Osiris','Achille','Loki','Ulysse','Hercule','Persée','Orion'] }
   };
-  var COAT = {
+  var COAT = I.coats || {
     noir:   ['Réglisse','Onyx','Ombre','Corbeau','Minuit','Panthère','Charbon','Velours'],
     blanc:  ['Neige','Flocon','Coton','Nuage','Perle','Ivoire','Givre','Sucre'],
     roux:   ['Caramel','Rouquin','Mandarine','Paprika','Cannelle','Abricot','Citrouille','Safran'],
@@ -22,7 +23,7 @@
     tigre:  ['Tigrou','Zèbre','Rayé','Sherkan','Tigrette','Lynx','Bengale','Tigre'],
     tricolore: ['Arlequin','Patchwork','Calico','Mosaïque','Confetti','Bigarrée','Caméléon','Pixel']
   };
-  var LABEL = { doux: 'Tout doux', chic: 'Chic', drole: 'Drôle', gourmand: 'Gourmand', nature: 'Nature', mythe: 'Mythologie' };
+  var LABEL = I.styles || { doux: 'Tout doux', chic: 'Chic', drole: 'Drôle', gourmand: 'Gourmand', nature: 'Nature', mythe: 'Mythologie' };
 
   var form = document.getElementById('name-form'), out = document.getElementById('names');
   if (!form) return;
@@ -40,12 +41,12 @@
       var src = sexe === 'les2' ? N[k].f.concat(N[k].m) : N[k][sexe];
       src.forEach(function (n) { pool.push({ n: n, t: LABEL[k] }); });
     });
-    if (coat && COAT[coat]) COAT[coat].forEach(function (n) { pool.push({ n: n, t: 'Selon le pelage' }); });
+    if (coat && COAT[coat]) COAT[coat].forEach(function (n) { pool.push({ n: n, t: I.byCoat || 'Selon le pelage' }); });
     var ini = initial();
     if (ini) pool = pool.filter(function (p) { return norm(p.n).charAt(0) === norm(ini); });
     var seen = {}, picks = shuffle(pool).filter(function (p) { if (seen[p.n]) return false; seen[p.n] = 1; return true; }).slice(0, 12);
     out.innerHTML = '';
-    if (!picks.length) { out.innerHTML = '<p>Aucun prénom avec ces critères. Essayez une autre initiale ou un autre style.</p>'; return; }
+    if (!picks.length) { out.innerHTML = '<p>' + (I.noName || 'Aucun prénom avec ces critères. Essayez une autre initiale ou un autre style.') + '</p>'; return; }
     picks.forEach(function (p, i) {
       var d = document.createElement('div');
       d.className = 'name'; d.style.animationDelay = (i * 45) + 'ms';

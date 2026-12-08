@@ -1,0 +1,405 @@
+{
+ "checked": "2026-12-08",
+ "races": [
+  {
+   "slug": "maine-coon",
+   "nom": "Maine Coon",
+   "accroche": "The gentle giant who follows you from room to room.",
+   "origine": "United States (Maine)",
+   "gabarit": "Large",
+   "poids_f": "about 4 to 7 kg (9–15 lb)",
+   "poids_m": "about 6 to 10 kg (13–22 lb)",
+   "poids_note": "Published ranges vary, even within TICA (from 13–18 lb to 18–22 lb for males). Every cat is different: your vet remains the reference for its ideal weight.",
+   "maturite": "Reaches adult size at around 3 to 5 years",
+   "esperance": "12.5 years and over",
+   "pelage": "Medium-long, thick and water-resistant, longer on the ruff, belly and britches",
+   "entretien": "A weekly comb is often enough; some cottony coats need daily combing.",
+   "caractere": [
+    "Gentle, sociable and not demanding",
+    "Likes to “help” and follow its humans, without necessarily being a lap cat",
+    "Usually gets on well with children, dogs and other cats",
+    "Rarely meows: it prefers little trills and chirps"
+   ],
+   "bon_a_savoir": "Big cat, big needs: get a very stable cat tree and a spacious litter tray. Responsible breeders screen for hypertrophic cardiomyopathy (HCM).",
+   "scores": {
+    "energie": 3,
+    "calin": 3,
+    "entretien": 3,
+    "voix": 1,
+    "enfants": 5,
+    "seul": 3,
+    "espace": 4
+   },
+   "sources": [
+    {
+     "titre": "TICA — Maine Coon (temperament, weight, grooming, health)",
+     "url": "https://tica.org/breed/maine-coon/"
+    },
+    {
+     "titre": "TICA — Official breed standard (PDF)",
+     "url": "https://tica.org/wp-content/uploads/2025/04/MaineCoonMCP.pdf"
+    }
+   ]
+  },
+  {
+   "slug": "ragdoll",
+   "nom": "Ragdoll",
+   "accroche": "The “rag doll” that goes limp in your arms.",
+   "origine": "United States (California)",
+   "gabarit": "Large",
+   "poids_f": "about 4.5 to 7 kg (10–15 lb)",
+   "poids_m": "about 7 to 9 kg (15–20 lb)",
+   "poids_note": "TICA ranges (females 10–15 lb, males 15–20 lb). Every cat is different: your vet remains the reference for its ideal weight.",
+   "maturite": "Reaches adult size at around 4 years, final colour at around 3 years",
+   "esperance": "Many live into their mid to late teens (15 years and over), depending on genetics and care",
+   "pelage": "Medium-long, silky, rabbit-like texture, blue eyes",
+   "entretien": "Brush or comb at least once a week, right down to the skin; watch for mats under the legs during moulting.",
+   "caractere": [
+    "Calm, affectionate and rather quiet",
+    "Often happy to be carried and goes floppy in your arms",
+    "Tolerant with children and other animals",
+    "Playful when young, then more laid-back"
+   ],
+   "bon_a_savoir": "If you want a very active or chatty cat, this is probably not the right breed. It tends to put on weight: interactive play matters.",
+   "scores": {
+    "energie": 2,
+    "calin": 5,
+    "entretien": 3,
+    "voix": 1,
+    "enfants": 5,
+    "seul": 2,
+    "espace": 3
+   },
+   "sources": [
+    {
+     "titre": "TICA — Ragdoll (temperament, weight, grooming, health)",
+     "url": "https://tica.org/breed/ragdoll/"
+    },
+    {
+     "titre": "TICA — Official breed standard (PDF)",
+     "url": "https://tica.org/wp-content/uploads/2025/04/Ragdoll.pdf"
+    }
+   ]
+  },
+  {
+   "slug": "british-shorthair",
+   "nom": "British Shorthair",
+   "accroche": "The calm teddy bear, independent and loyal.",
+   "origine": "Great Britain",
+   "gabarit": "Medium to large",
+   "poids_f": "about 3.5 to 5 kg (8–11 lb)",
+   "poids_m": "about 4.5 to 7 kg (10–16 lb)",
+   "poids_note": "TICA ranges (females 8–11 lb, males 10–16 lb). Every cat is different: your vet remains the reference for its ideal weight.",
+   "maturite": "Stocky, muscular cat that grows slowly",
+   "esperance": "12 to 20 years depending on lineage and living conditions",
+   "pelage": "Short, very dense and firm to the touch; blue (grey) is the best-known colour",
+   "entretien": "A wide-toothed comb once a week; a little more during the spring and autumn moults.",
+   "caractere": [
+    "Calm, discreet and a little reserved at first",
+    "Likes to be near you on the sofa, without being a lap cat",
+    "Tolerant with children and dogs, but doesn’t like being carried",
+    "Copes well with its own company while you’re out"
+   ],
+   "bon_a_savoir": "It loves food and doesn’t move much: watch portions and offer games to avoid weight gain.",
+   "scores": {
+    "energie": 1,
+    "calin": 3,
+    "entretien": 1,
+    "voix": 1,
+    "enfants": 4,
+    "seul": 5,
+    "espace": 2
+   },
+   "sources": [
+    {
+     "titre": "TICA — British Shorthair (temperament, weight, grooming, health)",
+     "url": "https://tica.org/breed/british-shorthair/"
+    },
+    {
+     "titre": "TICA — Official breed standard (PDF)",
+     "url": "https://tica.org/wp-content/uploads/2024/02/BritishSHLH.pdf"
+    }
+   ]
+  },
+  {
+   "slug": "sacre-de-birmanie",
+   "nom": "Birman",
+   "accroche": "Sapphire eyes and the white “gloves” of a “Velcro” cat.",
+   "origine": "First recognised in France (1920s)",
+   "gabarit": "Medium to large",
+   "poids_f": "about 5.5 kg (TICA guide)",
+   "poids_m": "about 5.5 kg and over (TICA guide)",
+   "poids_note": "TICA gives a guide of about 12 lb and notes that males are clearly larger than females. Every cat is different: your vet remains the reference for its ideal weight.",
+   "maturite": "Long cat with solid bone structure",
+   "esperance": "9 to 15 years and over",
+   "pelage": "Medium-long, silky, no undercoat: it mats little; white paws (“gloves”) and blue eyes",
+   "entretien": "A metal comb once a week, a little more in spring during the moult.",
+   "caractere": [
+    "Gentle, affectionate and very attached to its humans",
+    "Nicknamed the “Velcro” cat: it follows you all day",
+    "Soft voice; it “talks” more if you answer",
+    "Playful and curious, it enjoys puzzle toys"
+   ],
+   "bon_a_savoir": "It enjoys company: ideal if someone is often at home.",
+   "scores": {
+    "energie": 3,
+    "calin": 5,
+    "entretien": 2,
+    "voix": 2,
+    "enfants": 5,
+    "seul": 2,
+    "espace": 2
+   },
+   "sources": [
+    {
+     "titre": "TICA — Birman (temperament, weight, grooming)",
+     "url": "https://tica.org/breed/birman/"
+    },
+    {
+     "titre": "TICA — Official breed standard (PDF)",
+     "url": "https://tica.org/wp-content/uploads/2024/02/bi.pdf"
+    }
+   ]
+  },
+  {
+   "slug": "bengal",
+   "nom": "Bengal",
+   "accroche": "The look of a little leopard and boundless energy.",
+   "origine": "United States",
+   "gabarit": "Medium to large, very muscular",
+   "poids_f": "about 2.7 to 5.5 kg (6–12 lb)",
+   "poids_m": "about 4 to 7 kg (9–15 lb)",
+   "poids_note": "TICA ranges (females about 6–12 lb, males about 9–15 lb). Every cat is different: your vet remains the reference for its ideal weight.",
+   "maturite": "Reaches adult size at around 2 years",
+   "esperance": "12 to 20 years depending on environment and diet",
+   "pelage": "Short, soft and dense, spotted (rosettes) or marbled, sometimes glittered",
+   "entretien": "Little grooming for the short coat; a brush during the spring moult.",
+   "caractere": [
+    "Very energetic, curious and intelligent",
+    "Loves climbing, exploring and learning tricks (fetch, harness)",
+    "Wants to be wherever the action is",
+    "Cuddly… mostly when it decides to be"
+   ],
+   "bon_a_savoir": "If you want a cat that stays on the ground and keeps calm, the Bengal is probably not for you. Plan plenty of play, height and things to do.",
+   "scores": {
+    "energie": 5,
+    "calin": 3,
+    "entretien": 1,
+    "voix": 3,
+    "enfants": 4,
+    "seul": 1,
+    "espace": 5
+   },
+   "sources": [
+    {
+     "titre": "TICA — Bengal (temperament, weight, grooming, health)",
+     "url": "https://tica.org/breed/bengal/"
+    },
+    {
+     "titre": "TICA — Official breed standard (PDF)",
+     "url": "https://tica.org/wp-content/uploads/2024/02/bg.pdf"
+    }
+   ]
+  },
+  {
+   "slug": "persan",
+   "nom": "Persian",
+   "accroche": "Pure calm in a silky coat.",
+   "origine": "Unknown (a very old breed, shown at the first British cat shows)",
+   "gabarit": "Medium, looks bigger thanks to its fur",
+   "poids_f": "not specified by TICA",
+   "poids_m": "not specified by TICA (males larger)",
+   "poids_note": "TICA does not publish a weight range for the Persian: it describes it as a medium-sized, stocky, muscular cat. Your vet remains the reference for its ideal weight.",
+   "maturite": "Short, cobby body, short legs",
+   "esperance": "8 to 11 years according to TICA",
+   "pelage": "Long, abundant and flowing, with a thick ruff",
+   "entretien": "Daily combing with a metal comb is essential, plus regular baths and daily eye cleaning.",
+   "caractere": [
+    "Gentle, calm and rather quiet",
+    "Likes a peaceful home and gentle handling",
+    "Communicates mainly with its large, expressive eyes",
+    "Prefers to stay on the floor rather than climb furniture"
+   ],
+   "bon_a_savoir": "Its coat takes time every day. Responsible breeders screen in particular for polycystic kidney disease (PKD) and for breathing and eye problems.",
+   "scores": {
+    "energie": 1,
+    "calin": 3,
+    "entretien": 5,
+    "voix": 1,
+    "enfants": 4,
+    "seul": 4,
+    "espace": 1
+   },
+   "sources": [
+    {
+     "titre": "TICA — Persian (temperament, grooming, health)",
+     "url": "https://tica.org/breed/persian/"
+    },
+    {
+     "titre": "TICA — Official breed standard (PDF)",
+     "url": "https://tica.org/wp-content/uploads/2025/04/Persian.pdf"
+    }
+   ]
+  },
+  {
+   "slug": "siamois",
+   "nom": "Siamese",
+   "accroche": "The great talker who always has the last word.",
+   "origine": "Former Siam (now Thailand)",
+   "gabarit": "Medium, slender and muscular",
+   "poids_f": "about 2.3 to 3.6 kg (5–8 lb)",
+   "poids_m": "about 3.6 to 5.4 kg (8–12 lb)",
+   "poids_note": "TICA ranges (females about 5–8 lb, males about 8–12 lb). Your vet remains the reference for its ideal weight.",
+   "maturite": "Long, slim silhouette",
+   "esperance": "10 years and over; many live longer than average, sometimes past 20",
+   "pelage": "Very short, glossy and fine; dark mask and points, blue eyes",
+   "entretien": "A weekly comb is enough; it often sees grooming as a moment of affection.",
+   "caractere": [
+    "Very sociable, active and intelligent",
+    "Famous for its voice: it “talks” a lot",
+    "Doesn’t cope well with being alone for long",
+    "Loves heights and puzzle games, and can learn to fetch"
+   ],
+   "bon_a_savoir": "Ideal if you love a cat that interacts with you all day. Tell your vet it is a Siamese before any anaesthetic: TICA mentions a possible sensitivity.",
+   "scores": {
+    "energie": 5,
+    "calin": 5,
+    "entretien": 1,
+    "voix": 5,
+    "enfants": 5,
+    "seul": 1,
+    "espace": 4
+   },
+   "sources": [
+    {
+     "titre": "TICA — Siamese (temperament, weight, health)",
+     "url": "https://tica.org/breed/siamese/"
+    },
+    {
+     "titre": "TICA — Official breed standard (PDF)",
+     "url": "https://tica.org/wp-content/uploads/2018/08/si.pdf"
+    }
+   ]
+  },
+  {
+   "slug": "chartreux",
+   "nom": "Chartreux",
+   "accroche": "The blue French cat with a quiet smile.",
+   "origine": "France",
+   "gabarit": "Medium to large, sturdy on fine legs",
+   "poids_f": "lighter than the male",
+   "poids_m": "adults: about 5.4 to 7.3 kg (12–16 lb), males clearly larger",
+   "poids_note": "TICA gives 12–16 lb for mature adults and notes that males are much larger than females. Your vet remains the reference for its ideal weight.",
+   "maturite": "Males are slower to mature",
+   "esperance": "8 to 13 years and over",
+   "pelage": "Blue-grey only, thick and woolly, water-repellent; large orange eyes",
+   "entretien": "Regular combing, especially at the change of seasons, when it sheds its undercoat.",
+   "caractere": [
+    "Calm, gentle and attached to its humans",
+    "Quiet voice: it sometimes gives little chirps",
+    "Playful and intelligent, but keeps its paws on the ground",
+    "Good with children, other animals and older people"
+   ],
+   "bon_a_savoir": "Its calm nature makes it easier for it to stay home alone than some very sociable breeds.",
+   "scores": {
+    "energie": 2,
+    "calin": 3,
+    "entretien": 3,
+    "voix": 1,
+    "enfants": 5,
+    "seul": 4,
+    "espace": 2
+   },
+   "sources": [
+    {
+     "titre": "TICA — Chartreux (temperament, weight, grooming)",
+     "url": "https://tica.org/breed/chartreux/"
+    },
+    {
+     "titre": "TICA — Official breed standard (PDF)",
+     "url": "https://tica.org/wp-content/uploads/2024/02/cx.pdf"
+    }
+   ]
+  },
+  {
+   "slug": "sphynx",
+   "nom": "Sphynx",
+   "accroche": "The “Velcro” cat with chamois-like skin.",
+   "origine": "Canada",
+   "gabarit": "Medium, muscular, round belly",
+   "poids_f": "about 3.2 to 4.5 kg (7–10 lb)",
+   "poids_m": "about 3.6 to 5.4 kg (8–12 lb)",
+   "poids_note": "TICA ranges (females 7–10 lb, males 8–12 lb). Your vet remains the reference for its ideal weight.",
+   "maturite": "Big appetite and high metabolism",
+   "esperance": "7 to 15 years",
+   "pelage": "Almost hairless: a fine down gives a chamois-like texture",
+   "entretien": "A gentle bath every few months (not every week), weekly ear cleaning; protect from sun and cold.",
+   "caractere": [
+    "Extremely affectionate and curious",
+    "Wants to be with its humans all the time, often sleeps under the duvet",
+    "Happily welcomes visitors",
+    "Usually gets on well with dogs, children and other animals"
+   ],
+   "bon_a_savoir": "It is not hypoallergenic: some people with allergies react less, others still react. Spending time with the cat before adopting is essential.",
+   "scores": {
+    "energie": 4,
+    "calin": 5,
+    "entretien": 3,
+    "voix": 3,
+    "enfants": 5,
+    "seul": 1,
+    "espace": 3
+   },
+   "sources": [
+    {
+     "titre": "TICA — Sphynx (temperament, weight, care, allergies)",
+     "url": "https://tica.org/breed/sphynx/"
+    },
+    {
+     "titre": "TICA — Official breed standard (PDF)",
+     "url": "https://tica.org/wp-content/uploads/2025/04/Sphynx.pdf"
+    }
+   ]
+  },
+  {
+   "slug": "norvegien",
+   "nom": "Norwegian Forest Cat",
+   "accroche": "The Viking climber in a winter coat.",
+   "origine": "Norway",
+   "gabarit": "Medium to large, very muscular",
+   "poids_f": "about 3.6 to 5.4 kg (8–12 lb)",
+   "poids_m": "about 5.4 to 8.2 kg (12–18 lb)",
+   "poids_note": "TICA ranges (females 8–12 lb, males 12–18 lb). Your vet remains the reference for its ideal weight.",
+   "maturite": "Sometimes not fully mature until around 5 years",
+   "esperance": "13 years and over",
+   "pelage": "Medium-long, water-repellent, with a woolly undercoat; shorter in summer",
+   "entretien": "A weekly comb is usually enough, a little more in spring during the moult.",
+   "caractere": [
+    "Gentle, loyal and intelligent",
+    "Stays close to its family without necessarily being a lap cat",
+    "Often chooses one favourite person",
+    "Loves to climb: give it height"
+   ],
+   "bon_a_savoir": "Not very chatty, it communicates with little chirps and meows. It will love a sturdy cat tree with high platforms.",
+   "scores": {
+    "energie": 3,
+    "calin": 3,
+    "entretien": 2,
+    "voix": 2,
+    "enfants": 5,
+    "seul": 3,
+    "espace": 4
+   },
+   "sources": [
+    {
+     "titre": "TICA — Norwegian Forest (temperament, weight, grooming, health)",
+     "url": "https://tica.org/breed/norwegian-forest/"
+    },
+    {
+     "titre": "TICA — Official breed standard (PDF)",
+     "url": "https://tica.org/wp-content/uploads/2024/02/nf.pdf"
+    }
+   ]
+  }
+ ]
+}

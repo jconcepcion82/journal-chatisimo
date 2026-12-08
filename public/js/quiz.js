@@ -1,5 +1,6 @@
 // Questionnaire « Quel chat est fait pour moi ? » — compare vos réponses aux profils des races (window.RACES)
 (function () {
+  var I = window.I18N || {};
   var form = document.getElementById('quiz'), out = document.getElementById('quiz-results');
   if (!form || !window.RACES) return;
   // Chaque réponse donne une valeur idéale (1 à 5) pour un critère, avec un poids.
@@ -31,10 +32,10 @@
       var c = form.querySelector('input[name="' + q + '"]:checked');
       if (c) answers[q] = c.value; else missing++;
     });
-    if (missing > 3) { out.innerHTML = '<p>Répondez à quelques questions de plus pour un résultat utile.</p>'; return; }
+    if (missing > 3) { out.innerHTML = '<p>' + (I.quizMore || 'Répondez à quelques questions de plus pour un résultat utile.') + '</p>'; return; }
     var ranked = window.RACES.map(function (r) { return { r: r, s: score(r, answers) }; })
       .sort(function (a, b) { return b.s - a.s; });
-    out.innerHTML = '<h2>Les races qui vous correspondent le mieux</h2>';
+    out.innerHTML = '<h2>' + (I.quizTitle || 'Les races qui vous correspondent le mieux') + '</h2>';
     var box = document.createElement('div'); box.className = 'results';
     ranked.forEach(function (x, i) {
       var a = document.createElement('a'); a.className = 'result'; a.href = x.r.url; a.style.animationDelay = (i * 80) + 'ms';
@@ -43,7 +44,7 @@
     });
     out.appendChild(box);
     var note = document.createElement('p'); note.className = 'note';
-    note.textContent = 'Résultat indicatif, calculé à partir des descriptions officielles des races. Chaque chat a sa propre personnalité : rencontrez-le avant de vous décider, et pensez aussi aux chats de refuge, de race ou non.';
+    note.textContent = (I.quizNote || 'Résultat indicatif, calculé à partir des descriptions officielles des races. Chaque chat a sa propre personnalité : rencontrez-le avant de vous décider, et pensez aussi aux chats de refuge, de race ou non.');
     out.appendChild(note);
     out.scrollIntoView({ behavior: 'smooth', block: 'start' });
   });

@@ -1,5 +1,6 @@
 // Outils interactifs : âge, plantes, comparateur, checklist, recherche. Données : window.DATA
 (function () {
+  var I = window.I18N || {};
   var D = window.DATA || {};
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function norm(s) { return String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
@@ -25,9 +26,9 @@
       if (e) e.preventDefault();
       var y = parseInt(document.getElementById('ans').value || '0', 10), mo = parseInt(document.getElementById('mois').value || '0', 10);
       var m = Math.max(0, y * 12 + mo);
-      if (!m) { out.innerHTML = '<p class="note">Indiquez l’âge de votre chat.</p>'; return; }
+      if (!m) { out.innerHTML = '<p class="note">' + (I.ageNeed || 'Indiquez l’âge de votre chat.') + '</p>'; return; }
       var h = human(m), st = stage(m);
-      out.innerHTML = '<div class="big-result"><span class="n">' + h + ' ans</span><p style="margin:8px 0 0;font-size:1.1rem">en âge humain, environ. Stade de vie : <strong>' + esc(st.nom) + '</strong>.</p><p style="margin:6px 0 0">' + esc(st.txt) + '</p></div>';
+      out.innerHTML = '<div class="big-result"><span class="n">' + h + ' ' + (I.years || 'ans') + '</span><p style="margin:8px 0 0;font-size:1.1rem">' + (I.ageHuman || 'en âge humain, environ. Stade de vie :') + ' <strong>' + esc(st.nom) + '</strong>.</p><p style="margin:6px 0 0">' + esc(st.txt) + '</p></div>';
       document.querySelectorAll('#age-table tr[data-m]').forEach(function (tr) {
         tr.classList.toggle('on', Math.abs(+tr.dataset.m - m) < 1 || (+tr.dataset.m <= m && +tr.dataset.next > m));
       });
@@ -41,7 +42,7 @@
   var pf = document.getElementById('plant-q');
   if (pf) {
     var list = document.getElementById('plant-list'), filt = 'tous';
-    var LBL = { danger: '⚠️ Très dangereux', toxique: 'Toxique', ok: 'Non toxique' };
+    var LBL = I.plantLbl || { danger: '⚠️ Très dangereux', toxique: 'Toxique', ok: 'Non toxique' };
     function draw() {
       var q = norm(pf.value.trim());
       var items = D.plantes.filter(function (p) {
@@ -49,7 +50,7 @@
       });
       list.innerHTML = items.length ? items.map(function (p) {
         return '<div class="plant ' + p.statut + '"><span class="tag">' + LBL[p.statut] + '</span><div><strong>' + esc(p.nom) + '</strong>' + (p.alias ? '<small>' + esc(p.alias) + '</small>' : '') + (p.note ? '<p style="margin:6px 0 0">' + esc(p.note) + '</p>' : '') + '</div></div>';
-      }).join('') : '<p class="note">Cette plante n’est pas dans notre liste. Ne prenez pas de risque : vérifiez sur la liste complète de l’ASPCA ou demandez à votre vétérinaire.</p>';
+      }).join('') : '<p class="note">' + (I.plantNone || 'Cette plante n’est pas dans notre liste. Ne prenez pas de risque : vérifiez sur la liste complète de l’ASPCA ou demandez à votre vétérinaire.') + '</p>';
     }
     pf.addEventListener('input', draw);
     document.querySelectorAll('[data-pf]').forEach(function (b) {
@@ -62,9 +63,9 @@
   var cmp = document.getElementById('cmp');
   if (cmp) {
     var sels = document.querySelectorAll('.cmp-sel select');
-    var ROWS = [['Photo', 'img'], ['En bref', 'accroche'], ['Gabarit', 'gabarit'], ['Poids femelle', 'poids_f'], ['Poids mâle', 'poids_m'], ['Espérance de vie', 'esperance'], ['Pelage', 'pelage'], ['Entretien', 'entretien']];
-    var SC = [['Énergie', 'energie'], ['Câlins', 'calin'], ['Entretien du pelage', 'entretien'], ['Bavardage', 'voix'], ['Avec les enfants', 'enfants'], ['Supporte la solitude', 'seul']];
-    function dots(n) { return '<span class="dots5" aria-label="' + n + ' sur 5">' + '●'.repeat(n) + '<span style="opacity:.25">' + '●'.repeat(5 - n) + '</span></span>'; }
+    var ROWS = I.cmpRows || [['Photo', 'img'], ['En bref', 'accroche'], ['Gabarit', 'gabarit'], ['Poids femelle', 'poids_f'], ['Poids mâle', 'poids_m'], ['Espérance de vie', 'esperance'], ['Pelage', 'pelage'], ['Entretien', 'entretien']];
+    var SC = I.cmpScores || [['Énergie', 'energie'], ['Câlins', 'calin'], ['Entretien du pelage', 'entretien'], ['Bavardage', 'voix'], ['Avec les enfants', 'enfants'], ['Supporte la solitude', 'seul']];
+    function dots(n) { return '<span class="dots5" aria-label="' + n + ' ' + (I.of5 || 'sur 5') + '">' + '●'.repeat(n) + '<span style="opacity:.25">' + '●'.repeat(5 - n) + '</span></span>'; }
     function drawCmp() {
       var chosen = Array.prototype.map.call(sels, function (s) { return D.races.filter(function (r) { return r.slug === s.value; })[0]; }).filter(Boolean);
       var h = '<thead><tr><th></th>' + chosen.map(function (r) { return '<th><a href="' + r.url + '" style="color:#fff">' + esc(r.nom) + '</a></th>'; }).join('') + '</tr></thead><tbody>';
@@ -105,7 +106,7 @@
     var res = document.getElementById('search-res');
     function find() {
       var q = norm(sq.value.trim());
-      if (q.length < 2) { res.innerHTML = '<p class="note">Tapez au moins 2 lettres : litière, griffer, Maine Coon, lys…</p>'; return; }
+      if (q.length < 2) { res.innerHTML = '<p class="note">' + (I.searchShort || 'Tapez au moins 2 lettres : litière, griffer, Maine Coon, lys…') + '</p>'; return; }
       var words = q.split(/\s+/);
       var hits = D.index.map(function (it) {
         var t = norm(it.t), b = norm(it.b), s = 0;
@@ -114,7 +115,7 @@
       }).filter(function (x) { return x.s > 0; }).sort(function (a, b) { return b.s - a.s; }).slice(0, 15);
       res.innerHTML = hits.length ? hits.map(function (x) {
         return '<a href="' + x.it.u + '"><span class="type">' + esc(x.it.k) + '</span><strong>' + esc(x.it.t) + '</strong><small>' + esc(x.it.d) + '</small></a>';
-      }).join('') : '<p class="note">Aucun résultat. Essayez un autre mot, ou parcourez <a href="' + (D.journalUrl || '#') + '">le Journal</a>.</p>';
+      }).join('') : '<p class="note">' + (I.searchNone || 'Aucun résultat. Essayez un autre mot, ou parcourez') + ' <a href="' + (D.journalUrl || '#') + '">' + (I.theJournal || 'le Journal') + '</a>.</p>';
     }
     sq.addEventListener('input', find);
     var p = new URLSearchParams(location.search).get('q'); if (p) sq.value = p;

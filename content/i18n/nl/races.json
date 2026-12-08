@@ -1,0 +1,405 @@
+{
+ "checked": "2026-12-08",
+ "races": [
+  {
+   "slug": "maine-coon",
+   "nom": "Maine Coon",
+   "accroche": "De zachte reus die je van kamer tot kamer volgt.",
+   "origine": "Verenigde Staten (Maine)",
+   "gabarit": "Groot",
+   "poids_f": "ongeveer 4 tot 7 kg",
+   "poids_m": "ongeveer 6 tot 10 kg",
+   "poids_note": "De gepubliceerde marges verschillen, zelfs binnen TICA (van 13–18 lb tot 18–22 lb voor katers). Elke kat is anders: je dierenarts blijft de referentie voor zijn ideale gewicht.",
+   "maturite": "Volwassen grootte rond 3 tot 5 jaar",
+   "esperance": "12,5 jaar en meer",
+   "pelage": "Halflang, dik en waterafstotend, langer op de kraag, de buik en de ‘broek’",
+   "entretien": "Eén keer per week kammen volstaat vaak; sommige wollige vachten moeten dagelijks gekamd worden.",
+   "caractere": [
+    "Zacht, sociaal en weinig veeleisend",
+    "‘Helpt’ graag mee en volgt zijn mensen, zonder per se een schootkat te zijn",
+    "Kan meestal goed overweg met kinderen, honden en andere katten",
+    "Miauwt weinig: hij maakt liever kleine trillertjes en kwetterende geluidjes"
+   ],
+   "bon_a_savoir": "Grote kat, grote behoeften: voorzie een heel stabiele krabpaal en een ruime kattenbak. Serieuze fokkers laten testen op hypertrofische cardiomyopathie (HCM).",
+   "scores": {
+    "energie": 3,
+    "calin": 3,
+    "entretien": 3,
+    "voix": 1,
+    "enfants": 5,
+    "seul": 3,
+    "espace": 4
+   },
+   "sources": [
+    {
+     "titre": "TICA — Maine Coon (karakter, gewicht, verzorging, gezondheid)",
+     "url": "https://tica.org/breed/maine-coon/"
+    },
+    {
+     "titre": "TICA — Officiële rasstandaard (pdf)",
+     "url": "https://tica.org/wp-content/uploads/2025/04/MaineCoonMCP.pdf"
+    }
+   ]
+  },
+  {
+   "slug": "ragdoll",
+   "nom": "Ragdoll",
+   "accroche": "De ‘lappenpop’ die ontspant in je armen.",
+   "origine": "Verenigde Staten (Californië)",
+   "gabarit": "Groot",
+   "poids_f": "ongeveer 4,5 tot 7 kg",
+   "poids_m": "ongeveer 7 tot 9 kg",
+   "poids_note": "Marges van TICA (poezen 10–15 lb, katers 15–20 lb). Elke kat is anders: je dierenarts blijft de referentie voor zijn ideale gewicht.",
+   "maturite": "Volwassen grootte rond 4 jaar, definitieve kleur rond 3 jaar",
+   "esperance": "Veel ragdolls worden midden of eind tienerjaren (15 jaar en meer), afhankelijk van genetica en zorg",
+   "pelage": "Halflang, zijdezacht, een textuur zoals konijnenvacht, blauwe ogen",
+   "entretien": "Minstens één keer per week borstelen of kammen, tot op de huid; let op klitten onder de poten tijdens de rui.",
+   "caractere": [
+    "Rustig, aanhankelijk en eerder stil",
+    "Laat zich vaak dragen en wordt helemaal slap in je armen",
+    "Verdraagzaam met kinderen en andere dieren",
+    "Speels als hij jong is, daarna rustiger"
+   ],
+   "bon_a_savoir": "Zoek je een heel actieve of praatgrage kat, dan is dit waarschijnlijk niet het juiste ras. Hij komt makkelijk bij: samen spelen is belangrijk.",
+   "scores": {
+    "energie": 2,
+    "calin": 5,
+    "entretien": 3,
+    "voix": 1,
+    "enfants": 5,
+    "seul": 2,
+    "espace": 3
+   },
+   "sources": [
+    {
+     "titre": "TICA — Ragdoll (karakter, gewicht, verzorging, gezondheid)",
+     "url": "https://tica.org/breed/ragdoll/"
+    },
+    {
+     "titre": "TICA — Officiële rasstandaard (pdf)",
+     "url": "https://tica.org/wp-content/uploads/2025/04/Ragdoll.pdf"
+    }
+   ]
+  },
+  {
+   "slug": "british-shorthair",
+   "nom": "Britse korthaar",
+   "accroche": "De rustige teddybeer, onafhankelijk en trouw.",
+   "origine": "Groot-Brittannië",
+   "gabarit": "Middelgroot tot groot",
+   "poids_f": "ongeveer 3,5 tot 5 kg",
+   "poids_m": "ongeveer 4,5 tot 7 kg",
+   "poids_note": "Marges van TICA (poezen 8–11 lb, katers 10–16 lb). Elke kat is anders: je dierenarts blijft de referentie voor zijn ideale gewicht.",
+   "maturite": "Gedrongen, gespierde kat die traag groeit",
+   "esperance": "12 tot 20 jaar, afhankelijk van afkomst en leefomstandigheden",
+   "pelage": "Kort, heel dicht en stevig aanvoelend; blauw (grijs) is de bekendste kleur",
+   "entretien": "Eén keer per week een kam met brede tanden; iets vaker tijdens de rui in de lente en de herfst.",
+   "caractere": [
+    "Rustig, discreet en in het begin wat terughoudend",
+    "Zit graag bij je in de zetel, zonder een schootkat te zijn",
+    "Verdraagzaam met kinderen en honden, maar wordt niet graag opgetild",
+    "Kan goed alleen zijn als je weg bent"
+   ],
+   "bon_a_savoir": "Hij eet graag en beweegt weinig: let op de porties en zorg voor spelletjes om overgewicht te vermijden.",
+   "scores": {
+    "energie": 1,
+    "calin": 3,
+    "entretien": 1,
+    "voix": 1,
+    "enfants": 4,
+    "seul": 5,
+    "espace": 2
+   },
+   "sources": [
+    {
+     "titre": "TICA — British Shorthair (karakter, gewicht, verzorging, gezondheid)",
+     "url": "https://tica.org/breed/british-shorthair/"
+    },
+    {
+     "titre": "TICA — Officiële rasstandaard (pdf)",
+     "url": "https://tica.org/wp-content/uploads/2024/02/BritishSHLH.pdf"
+    }
+   ]
+  },
+  {
+   "slug": "sacre-de-birmanie",
+   "nom": "Heilige Birmaan",
+   "accroche": "Saffierblauwe ogen en witte ‘handschoentjes’ van een ‘klittenbandkat’.",
+   "origine": "Eerst erkend in Frankrijk (jaren 1920)",
+   "gabarit": "Middelgroot tot groot",
+   "poids_f": "ongeveer 5,5 kg (richtwaarde TICA)",
+   "poids_m": "ongeveer 5,5 kg en meer (richtwaarde TICA)",
+   "poids_note": "TICA geeft een richtwaarde van ongeveer 12 lb en vermeldt dat katers duidelijk groter zijn dan poezen. Elke kat is anders: je dierenarts blijft de referentie voor zijn ideale gewicht.",
+   "maturite": "Lange kat met een stevig skelet",
+   "esperance": "9 tot 15 jaar en meer",
+   "pelage": "Halflang, zijdezacht, zonder ondervacht: klit weinig; witte voetjes (‘handschoentjes’) en blauwe ogen",
+   "entretien": "Eén keer per week een metalen kam, iets vaker in de lente tijdens de rui.",
+   "caractere": [
+    "Zacht, aanhankelijk en erg gehecht aan zijn mensen",
+    "Bijgenaamd de ‘klittenbandkat’: hij volgt je de hele dag",
+    "Zachte stem; hij ‘praat’ meer als je antwoordt",
+    "Speels en nieuwsgierig, houdt van speelgoed dat hem laat nadenken"
+   ],
+   "bon_a_savoir": "Hij houdt van gezelschap: ideaal als er vaak iemand thuis is.",
+   "scores": {
+    "energie": 3,
+    "calin": 5,
+    "entretien": 2,
+    "voix": 2,
+    "enfants": 5,
+    "seul": 2,
+    "espace": 2
+   },
+   "sources": [
+    {
+     "titre": "TICA — Birman / Heilige Birmaan (karakter, gewicht, verzorging)",
+     "url": "https://tica.org/breed/birman/"
+    },
+    {
+     "titre": "TICA — Officiële rasstandaard (pdf)",
+     "url": "https://tica.org/wp-content/uploads/2024/02/bi.pdf"
+    }
+   ]
+  },
+  {
+   "slug": "bengal",
+   "nom": "Bengaal",
+   "accroche": "De look van een kleine luipaard en energie in overvloed.",
+   "origine": "Verenigde Staten",
+   "gabarit": "Middelgroot tot groot, heel gespierd",
+   "poids_f": "ongeveer 2,7 tot 5,5 kg",
+   "poids_m": "ongeveer 4 tot 7 kg",
+   "poids_note": "Marges van TICA (poezen ongeveer 6–12 lb, katers ongeveer 9–15 lb). Elke kat is anders: je dierenarts blijft de referentie voor zijn ideale gewicht.",
+   "maturite": "Volwassen grootte rond 2 jaar",
+   "esperance": "12 tot 20 jaar, afhankelijk van omgeving en voeding",
+   "pelage": "Kort, zacht en dicht, gevlekt (rozetten) of gemarmerd, soms met glitterglans",
+   "entretien": "Weinig verzorging voor de korte vacht; borstelen tijdens de rui in de lente.",
+   "caractere": [
+    "Heel energiek, nieuwsgierig en slim",
+    "Klimt, verkent en leert graag trucjes (apporteren, tuigje)",
+    "Wil er altijd bij zijn waar er iets gebeurt",
+    "Knuffelt… vooral als hij er zelf zin in heeft"
+   ],
+   "bon_a_savoir": "Wil je een kat die op de grond en rustig blijft, dan is de Bengaal waarschijnlijk niets voor jou. Voorzie veel spel, hoogte en bezigheid.",
+   "scores": {
+    "energie": 5,
+    "calin": 3,
+    "entretien": 1,
+    "voix": 3,
+    "enfants": 4,
+    "seul": 1,
+    "espace": 5
+   },
+   "sources": [
+    {
+     "titre": "TICA — Bengal (karakter, gewicht, verzorging, gezondheid)",
+     "url": "https://tica.org/breed/bengal/"
+    },
+    {
+     "titre": "TICA — Officiële rasstandaard (pdf)",
+     "url": "https://tica.org/wp-content/uploads/2024/02/bg.pdf"
+    }
+   ]
+  },
+  {
+   "slug": "persan",
+   "nom": "Pers",
+   "accroche": "De grote rust in een zijden vacht.",
+   "origine": "Onbekend (heel oud ras, al te zien op de eerste Britse tentoonstellingen)",
+   "gabarit": "Middelgroot, lijkt groter door de vacht",
+   "poids_f": "niet vermeld door TICA",
+   "poids_m": "niet vermeld door TICA (katers groter)",
+   "poids_note": "TICA publiceert geen gewichtsmarge voor de Pers: het beschrijft hem als een middelgrote, gedrongen en gespierde kat. Je dierenarts blijft de referentie voor zijn ideale gewicht.",
+   "maturite": "Kort, gedrongen lichaam, korte poten",
+   "esperance": "8 tot 11 jaar volgens TICA",
+   "pelage": "Lang, overvloedig en golvend, met een dikke kraag",
+   "entretien": "Dagelijks kammen met een metalen kam is onmisbaar, plus regelmatig een bad en dagelijks de ogen schoonmaken.",
+   "caractere": [
+    "Zacht, rustig en eerder stil",
+    "Houdt van een vredige omgeving en voorzichtige aanrakingen",
+    "Communiceert vooral met zijn grote, expressieve ogen",
+    "Blijft liever op de grond dan op meubels te klimmen"
+   ],
+   "bon_a_savoir": "Zijn vacht vraagt elke dag tijd. Serieuze fokkers laten onder meer testen op polycysteuze nieren (PKD) en op problemen met ademhaling en ogen.",
+   "scores": {
+    "energie": 1,
+    "calin": 3,
+    "entretien": 5,
+    "voix": 1,
+    "enfants": 4,
+    "seul": 4,
+    "espace": 1
+   },
+   "sources": [
+    {
+     "titre": "TICA — Pers (karakter, verzorging, gezondheid)",
+     "url": "https://tica.org/breed/persian/"
+    },
+    {
+     "titre": "TICA — Officiële rasstandaard (pdf)",
+     "url": "https://tica.org/wp-content/uploads/2025/04/Persian.pdf"
+    }
+   ]
+  },
+  {
+   "slug": "siamois",
+   "nom": "Siamees",
+   "accroche": "De grote kletskous die altijd het laatste woord heeft.",
+   "origine": "Het vroegere Siam (het huidige Thailand)",
+   "gabarit": "Middelgroot, slank en gespierd",
+   "poids_f": "ongeveer 2,3 tot 3,6 kg",
+   "poids_m": "ongeveer 3,6 tot 5,4 kg",
+   "poids_note": "Marges van TICA (poezen ongeveer 5–8 lb, katers ongeveer 8–12 lb). Je dierenarts blijft de referentie voor zijn ideale gewicht.",
+   "maturite": "Lang en slank silhouet",
+   "esperance": "10 jaar en meer; veel siamezen worden ouder dan gemiddeld, soms ouder dan 20 jaar",
+   "pelage": "Heel kort, glanzend en fijn; donker masker en donkere uiteinden, blauwe ogen",
+   "entretien": "Eén keer per week kammen volstaat; hij ziet borstelen vaak als een knuffelmoment.",
+   "caractere": [
+    "Heel sociaal, actief en slim",
+    "Bekend om zijn stem: hij ‘praat’ veel",
+    "Kan slecht lang alleen zijn",
+    "Houdt van hoogtes en denkspelletjes en kan leren apporteren"
+   ],
+   "bon_a_savoir": "Ideaal als je houdt van een kat die de hele dag met je bezig is. Meld de dierenarts dat het om een Siamees gaat vóór een verdoving: TICA vermeldt een mogelijke gevoeligheid.",
+   "scores": {
+    "energie": 5,
+    "calin": 5,
+    "entretien": 1,
+    "voix": 5,
+    "enfants": 5,
+    "seul": 1,
+    "espace": 4
+   },
+   "sources": [
+    {
+     "titre": "TICA — Siamees (karakter, gewicht, gezondheid)",
+     "url": "https://tica.org/breed/siamese/"
+    },
+    {
+     "titre": "TICA — Officiële rasstandaard (pdf)",
+     "url": "https://tica.org/wp-content/uploads/2018/08/si.pdf"
+    }
+   ]
+  },
+  {
+   "slug": "chartreux",
+   "nom": "Chartreux",
+   "accroche": "De blauwe Franse kat met de rustige glimlach.",
+   "origine": "Frankrijk",
+   "gabarit": "Middelgroot tot groot, robuust op slanke poten",
+   "poids_f": "lichter dan de kater",
+   "poids_m": "volwassenen: ongeveer 5,4 tot 7,3 kg (katers duidelijk groter)",
+   "poids_note": "TICA vermeldt 12–16 lb voor volwassen dieren en zegt dat katers veel groter zijn dan poezen. Je dierenarts blijft de referentie voor zijn ideale gewicht.",
+   "maturite": "Katers zijn trager volwassen",
+   "esperance": "8 tot 13 jaar en meer",
+   "pelage": "Alleen blauwgrijs, dik en wollig, waterafstotend; grote oranje ogen",
+   "entretien": "Regelmatig kammen, vooral bij de seizoenswissels, wanneer hij zijn ondervacht verliest.",
+   "caractere": [
+    "Rustig, zacht en gehecht aan zijn mensen",
+    "Discrete stem: soms een klein piepgeluidje",
+    "Speels en slim, maar blijft met zijn poten op de grond",
+    "Goed met kinderen, andere dieren en oudere mensen"
+   ],
+   "bon_a_savoir": "Door zijn rust kan hij makkelijker alleen thuisblijven dan sommige heel sociale rassen.",
+   "scores": {
+    "energie": 2,
+    "calin": 3,
+    "entretien": 3,
+    "voix": 1,
+    "enfants": 5,
+    "seul": 4,
+    "espace": 2
+   },
+   "sources": [
+    {
+     "titre": "TICA — Chartreux (karakter, gewicht, verzorging)",
+     "url": "https://tica.org/breed/chartreux/"
+    },
+    {
+     "titre": "TICA — Officiële rasstandaard (pdf)",
+     "url": "https://tica.org/wp-content/uploads/2024/02/cx.pdf"
+    }
+   ]
+  },
+  {
+   "slug": "sphynx",
+   "nom": "Sphynx",
+   "accroche": "De ‘klittenbandkat’ met een huid als zeemleer.",
+   "origine": "Canada",
+   "gabarit": "Middelgroot, gespierd, ronde buik",
+   "poids_f": "ongeveer 3,2 tot 4,5 kg",
+   "poids_m": "ongeveer 3,6 tot 5,4 kg",
+   "poids_note": "Marges van TICA (poezen 7–10 lb, katers 8–12 lb). Je dierenarts blijft de referentie voor zijn ideale gewicht.",
+   "maturite": "Grote eetlust en snelle stofwisseling",
+   "esperance": "7 tot 15 jaar",
+   "pelage": "Bijna naakt: een fijn donslaagje geeft een textuur als zeemleer",
+   "entretien": "Om de paar maanden een zacht bad (niet elke week), wekelijks de oren reinigen; beschermen tegen zon en kou.",
+   "caractere": [
+    "Uiterst aanhankelijk en nieuwsgierig",
+    "Wil altijd bij zijn mensen zijn, slaapt vaak onder het dekbed",
+    "Verwelkomt graag bezoekers",
+    "Kan meestal goed overweg met honden, kinderen en andere dieren"
+   ],
+   "bon_a_savoir": "Hij is niet hypoallergeen: sommige mensen met een allergie reageren minder, anderen reageren toch. Een test ter plaatse vóór de adoptie is onmisbaar.",
+   "scores": {
+    "energie": 4,
+    "calin": 5,
+    "entretien": 3,
+    "voix": 3,
+    "enfants": 5,
+    "seul": 1,
+    "espace": 3
+   },
+   "sources": [
+    {
+     "titre": "TICA — Sphynx (karakter, gewicht, verzorging, allergieën)",
+     "url": "https://tica.org/breed/sphynx/"
+    },
+    {
+     "titre": "TICA — Officiële rasstandaard (pdf)",
+     "url": "https://tica.org/wp-content/uploads/2025/04/Sphynx.pdf"
+    }
+   ]
+  },
+  {
+   "slug": "norvegien",
+   "nom": "Noorse boskat",
+   "accroche": "De Vikingklimmer met een wintervacht.",
+   "origine": "Noorwegen",
+   "gabarit": "Middelgroot tot groot, heel gespierd",
+   "poids_f": "ongeveer 3,6 tot 5,4 kg",
+   "poids_m": "ongeveer 5,4 tot 8,2 kg",
+   "poids_note": "Marges van TICA (poezen 8–12 lb, katers 12–18 lb). Je dierenarts blijft de referentie voor zijn ideale gewicht.",
+   "maturite": "Soms pas helemaal volwassen rond 5 jaar",
+   "esperance": "13 jaar en meer",
+   "pelage": "Halflang, waterafstotend, met een wollige ondervacht; korter in de zomer",
+   "entretien": "Eén keer per week kammen volstaat meestal, iets vaker in de lente tijdens de rui.",
+   "caractere": [
+    "Zacht, trouw en slim",
+    "Blijft dicht bij zijn gezin zonder per se een schootkat te zijn",
+    "Kiest vaak één favoriete persoon",
+    "Klimt dolgraag: voorzie hoogte"
+   ],
+   "bon_a_savoir": "Hij praat weinig en communiceert met kleine piepjes en miauwtjes. Een stevige krabpaal met hoge platformen zal hij geweldig vinden.",
+   "scores": {
+    "energie": 3,
+    "calin": 3,
+    "entretien": 2,
+    "voix": 2,
+    "enfants": 5,
+    "seul": 3,
+    "espace": 4
+   },
+   "sources": [
+    {
+     "titre": "TICA — Norwegian Forest (karakter, gewicht, verzorging, gezondheid)",
+     "url": "https://tica.org/breed/norwegian-forest/"
+    },
+    {
+     "titre": "TICA — Officiële rasstandaard (pdf)",
+     "url": "https://tica.org/wp-content/uploads/2024/02/nf.pdf"
+    }
+   ]
+  }
+ ]
+}

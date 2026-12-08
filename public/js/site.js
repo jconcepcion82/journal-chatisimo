@@ -76,9 +76,9 @@
   var lb = document.createElement('div');
   lb.className = 'lightbox'; lb.setAttribute('role', 'dialog'); lb.setAttribute('aria-modal', 'true'); lb.setAttribute('aria-label', 'Photo agrandie');
   lb.innerHTML = '<div class="stage"><img alt=""></div>' +
-    '<button class="round lb-close" type="button" aria-label="Fermer">✕</button>' +
-    '<button class="round lb-prev" type="button" aria-label="Photo précédente">←</button>' +
-    '<button class="round lb-next" type="button" aria-label="Photo suivante">→</button>' +
+    '<button class="round lb-close" type="button" aria-label="' + ((window.I18N||{}).close || 'Fermer') + '">✕</button>' +
+    '<button class="round lb-prev" type="button" aria-label="' + ((window.I18N||{}).prev || 'Photo précédente') + '">←</button>' +
+    '<button class="round lb-next" type="button" aria-label="' + ((window.I18N||{}).next || 'Photo suivante') + '">→</button>' +
     '<p class="lb-cap"></p>';
   document.body.appendChild(lb);
   var img = lb.querySelector('img'), stage = lb.querySelector('.stage'), cap = lb.querySelector('.lb-cap');
@@ -148,7 +148,7 @@
       var action = f.getAttribute('data-letter');
       if (!action) {
         e.preventDefault();
-        f.innerHTML = '<p class="ok">Merci ! La lettre du chat arrive très bientôt : votre inscription sera activée au lancement.</p>';
+        f.innerHTML = '<p class="ok">' + ((window.I18N||{}).letterOk || 'Merci ! La lettre du chat arrive très bientôt : votre inscription sera activée au lancement.') + '</p>';
       }
       remember();
     });
